@@ -1,0 +1,1619 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flight Plan 2026-2031 · Zero-to-Skilled · India → Germany / Australia</title>
+<meta name="description" content="A 5-year, execution-grade roadmap for a hardworking 30-year-old starting from zero technical baseline. Primary target: Germany via Chancenkarte. Secondary: Australia via 482 employer sponsorship. Verified June 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FBFAF7; --bg2:#F3F1EB; --bg3:#EAE7DE;
+  --ink:#1B1C20; --ink2:#54565E; --ink3:#8B8D95;
+  --line:rgba(27,28,32,.13); --line2:rgba(27,28,32,.3);
+  --au:#7A5A00; --au-bg:#F5ECD2; --au-strong:#A87E00;
+  --de:#992721; --de-bg:#F8E6E3; --de-strong:#B23B33;
+  --go:#1E6B42; --go-bg:#E1F0E5;
+  --info:#1C5C9C; --info-bg:#E4EEF8;
+  --warn:#8A5800; --warn-bg:#F7ECD2;
+  --board:#15161A; --board-ink:#EDEBE3; --board-dim:#9A9CA6; --board-au:#E9C35B; --board-de:#F0857B; --board-go:#7DD3A0;
+  --r1:8px; --r2:12px; --r3:16px;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --disp:"Archivo",var(--sans);
+  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#17181C; --bg2:#1F2026; --bg3:#282A31;
+    --ink:#EDEBE3; --ink2:#B2B4BC; --ink3:#83858E;
+    --line:rgba(237,235,227,.13); --line2:rgba(237,235,227,.3);
+    --au:#E3BD55; --au-bg:#322A10; --au-strong:#E9C35B;
+    --de:#F0857B; --de-bg:#3A1F1C; --de-strong:#F0857B;
+    --go:#7DD3A0; --go-bg:#15301F;
+    --info:#85B7EB; --info-bg:#14283C;
+    --warn:#EFC15A; --warn-bg:#33280F;
+    --board:#0E0F12; --board-ink:#EDEBE3;
+  }
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto} *{transition:none!important;animation:none!important}}
+body{font-family:var(--sans);background:var(--bg);color:var(--ink);font-size:15.5px;line-height:1.62}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--disp);letter-spacing:-.015em;line-height:1.18}
+h2{font-size:27px;font-weight:800;margin-bottom:6px}
+h3{font-size:18px;font-weight:700;margin:26px 0 10px}
+.sub{color:var(--ink2);max-width:72ch;margin-bottom:22px}
+.mono,td.n,.n{font-family:var(--mono);font-variant-numeric:tabular-nums}
+a{color:var(--info);text-decoration:none;border-bottom:1px solid transparent}
+a:hover{border-bottom-color:var(--info)}
+:focus-visible{outline:2px solid var(--info);outline-offset:2px;border-radius:4px}
+
+/* ---------- departure board hero ---------- */
+.board{background:var(--board);color:var(--board-ink);padding:34px 0 26px}
+.board .wrap{display:flex;flex-direction:column;gap:18px}
+.b-route{font-family:var(--mono);font-size:13px;letter-spacing:.14em;color:var(--board-dim);display:flex;flex-wrap:wrap;gap:8px 26px}
+.b-route b{color:var(--board-ink);font-weight:600}
+.b-route .au{color:var(--board-au)} .b-route .de{color:var(--board-de)} .b-route .go{color:var(--board-go)}
+.board h1{font-size:clamp(30px,6vw,52px);font-weight:800;letter-spacing:-.025em}
+.board h1 .thin{color:var(--board-dim);font-weight:500}
+.b-line{height:1px;background:rgba(237,235,227,.18)}
+.b-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:14px}
+.b-stat{font-family:var(--mono)}
+.b-stat .k{font-size:11px;letter-spacing:.16em;color:var(--board-dim);display:block;margin-bottom:3px}
+.b-stat .v{font-size:17px;font-weight:600}
+.cursor{display:inline-block;width:.55em;height:1.05em;background:var(--board-go);vertical-align:-2px;animation:blink 1.15s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+
+/* ---------- nav ---------- */
+nav{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px solid var(--line)}
+.tabs{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;padding:8px 0}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;font-family:var(--disp);font-weight:700;font-size:13.5px;color:var(--ink2);background:none;border:none;padding:8px 13px;border-radius:999px;cursor:pointer;white-space:nowrap}
+.tab:hover{color:var(--ink);background:var(--bg2)}
+.tab.on{color:var(--bg);background:var(--ink)}
+.navprog{height:3px;background:var(--bg3);border-radius:3px;overflow:hidden;margin-bottom:8px}
+.navprog i{display:block;height:100%;width:0;background:var(--go);transition:width .4s}
+.navprog-row{display:flex;align-items:center;gap:10px}
+.navprog-row .pct{font-family:var(--mono);font-size:11px;color:var(--ink3);flex:none;padding-bottom:8px}
+
+/* ---------- layout ---------- */
+main{padding:34px 0 70px}
+section{display:none}
+section.on{display:block;animation:fade .25s ease}
+@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+.eyebrow{font-family:var(--mono);font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink3);margin-bottom:8px}
+
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+@media(max-width:840px){.grid3,.grid4{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.grid2,.grid3,.grid4{grid-template-columns:1fr}}
+
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:var(--r2);padding:18px 18px 16px}
+.card h4{font-family:var(--disp);font-size:15.5px;font-weight:700;margin-bottom:6px}
+.card p{font-size:14px;color:var(--ink2)}
+.card.au{border-top:3px solid var(--au-strong)}
+.card.de{border-top:3px solid var(--de-strong)}
+.card.go{border-top:3px solid var(--go)}
+.card.info{border-top:3px solid var(--info)}
+
+.badge{display:inline-block;font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.04em;padding:2px 9px;border-radius:999px;margin:2px 4px 2px 0;border:1px solid transparent}
+.badge.au{background:var(--au-bg);color:var(--au)}
+.badge.de{background:var(--de-bg);color:var(--de)}
+.badge.go{background:var(--go-bg);color:var(--go)}
+.badge.info{background:var(--info-bg);color:var(--info)}
+.badge.warn{background:var(--warn-bg);color:var(--warn)}
+.badge.dim{background:var(--bg3);color:var(--ink2)}
+
+.callout{border-radius:var(--r2);padding:16px 18px;margin:18px 0;font-size:14.5px}
+.callout b{font-family:var(--disp)}
+.callout.go{background:var(--go-bg);color:var(--ink)}
+.callout.warn{background:var(--warn-bg)}
+.callout.info{background:var(--info-bg)}
+.callout.de{background:var(--de-bg)}
+.callout.au{background:var(--au-bg)}
+
+table{width:100%;border-collapse:collapse;font-size:13.8px;margin:14px 0}
+.tblwrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r2)}
+.tblwrap table{margin:0}
+th{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;text-align:left;color:var(--ink3);padding:10px 12px;border-bottom:1px solid var(--line2);background:var(--bg2)}
+td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:none}
+td.n{white-space:nowrap;font-size:13px}
+
+ul.tick{list-style:none;margin:8px 0}
+ul.tick li{padding:5px 0 5px 24px;position:relative;font-size:14.5px;color:var(--ink2)}
+ul.tick li::before{content:"";position:absolute;left:4px;top:13px;width:7px;height:7px;border-radius:2px;background:var(--ink3)}
+ul.tick.go li::before{background:var(--go)}
+ul.tick.au li::before{background:var(--au-strong)}
+ul.tick.de li::before{background:var(--de-strong)}
+ul.tick.warn li::before{background:var(--warn)}
+
+/* timeline strip */
+.years{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:20px 0}
+@media(max-width:760px){.years{grid-template-columns:1fr}}
+.yr{background:var(--bg2);border:1px solid var(--line);border-radius:var(--r2);padding:14px}
+.yr .y{font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:var(--ink3)}
+.yr b{font-family:var(--disp);display:block;font-size:14.5px;margin:4px 0 6px}
+.yr p{font-size:12.8px;color:var(--ink2)}
+
+/* score bars */
+.score{display:grid;grid-template-columns:1fr auto;gap:4px 12px;align-items:center;font-size:13.5px}
+.score .bar{grid-column:1/-1;height:7px;border-radius:99px;background:var(--bg3);overflow:hidden;margin-bottom:8px}
+.score .bar i{display:block;height:100%;border-radius:99px}
+.score.au .bar i{background:var(--au-strong)}
+.score.de .bar i{background:var(--de-strong)}
+
+/* project cards */
+.proj{display:grid;gap:12px}
+.pcard{background:var(--bg2);border:1px solid var(--line);border-left:4px solid var(--ink3);border-radius:var(--r1);padding:14px 16px}
+.pcard.l1{border-left-color:var(--go)} .pcard.l2{border-left-color:var(--info)} .pcard.l3{border-left-color:var(--warn)} .pcard.l4{border-left-color:var(--de-strong)}
+.pcard .ph{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline}
+.pcard h4{font-family:var(--disp);font-size:15px;font-weight:700}
+.pcard .pid{font-family:var(--mono);font-size:11px;color:var(--ink3);letter-spacing:.1em}
+.pcard p{font-size:13.8px;color:var(--ink2);margin:6px 0 8px}
+
+/* resource cards */
+.res{background:var(--bg2);border:1px solid var(--line);border-radius:var(--r2);padding:15px 16px}
+.res h4{font-family:var(--disp);font-size:14.5px;font-weight:700;margin-bottom:4px}
+.res p{font-size:13.3px;color:var(--ink2);margin:5px 0 8px}
+.res .meta{font-family:var(--mono);font-size:11.5px;color:var(--ink3);display:flex;flex-wrap:wrap;gap:4px 14px}
+.res .links{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+a.rl{font-family:var(--mono);font-size:11px;color:var(--info);background:var(--info-bg);border:1px solid transparent;border-radius:999px;padding:3px 10px;line-height:1.5;white-space:nowrap}
+a.rl:hover{border-color:var(--info);border-bottom-color:var(--info)}
+a.rl::after{content:" \2197";font-size:10px;opacity:.8}
+
+/* schedule */
+.slot{display:grid;grid-template-columns:86px 1fr;gap:14px;padding:11px 0;border-bottom:1px dashed var(--line)}
+.slot:last-child{border-bottom:none}
+.slot .t{font-family:var(--mono);font-size:12.5px;color:var(--ink3);padding-top:2px}
+.slot b{font-family:var(--disp);font-size:14px;display:block}
+.slot p{font-size:13.3px;color:var(--ink2)}
+
+/* checklist */
+.ckgroup{margin-bottom:26px}
+.ckhead{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:8px}
+.ckhead .cnt{font-family:var(--mono);font-size:12px;color:var(--ink3)}
+.ck{display:flex;gap:12px;align-items:flex-start;background:var(--bg2);border:1px solid var(--line);border-radius:var(--r1);padding:11px 14px;margin-bottom:7px;cursor:pointer}
+.ck:hover{border-color:var(--line2)}
+.ck input{width:17px;height:17px;margin-top:3px;accent-color:var(--go);flex:none;cursor:pointer}
+.ck .tx b{font-size:14px;font-weight:600;display:block}
+.ck .tx span{font-family:var(--mono);font-size:11px;color:var(--ink3)}
+.ck.done .tx b{text-decoration:line-through;color:var(--ink3)}
+.btn{font-family:var(--disp);font-weight:700;font-size:13px;background:var(--ink);color:var(--bg);border:none;border-radius:999px;padding:9px 16px;cursor:pointer}
+.btn.ghost{background:var(--bg3);color:var(--ink2)}
+
+details{border:1px solid var(--line);border-radius:var(--r2);background:var(--bg2);margin:10px 0}
+details summary{cursor:pointer;font-family:var(--disp);font-weight:700;font-size:14.5px;padding:13px 16px;list-style:none;display:flex;justify-content:space-between;gap:10px}
+details summary::after{content:"+";font-family:var(--mono);color:var(--ink3)}
+details[open] summary::after{content:"–"}
+details .body{padding:0 16px 14px;font-size:14px;color:var(--ink2)}
+
+footer{border-top:1px solid var(--line);padding:26px 0 50px;color:var(--ink3);font-size:13px}
+footer .wrap{display:grid;gap:8px}
+@media print{nav,.btn{display:none} section{display:block!important;page-break-after:always} .board{background:#fff;color:#000}}
+</style>
+</head>
+<body>
+
+<header class="board">
+  <div class="wrap">
+    <div class="b-route">
+      <span>ROUTE <b>IN&nbsp;→&nbsp;<span class="de">DE</span>&nbsp;/&nbsp;<span class="au">AU</span></b></span>
+      <span>WINDOW <b>2026 – 2031</b></span>
+      <span>STATUS <b class="go" id="boardStatus">BOARDING · YEAR 1</b><span class="cursor"></span></span>
+    </div>
+    <h1>Flight Plan<span class="thin"> · Zero-to-Skilled · Career Switch into AI Operations</span></h1>
+    <div class="b-line"></div>
+    <div class="b-stats">
+      <div class="b-stat"><span class="k">STARTING POSITION</span><span class="v">Age 30 · Zero technical baseline</span></div>
+      <div class="b-stat"><span class="k">PRIMARY TARGET</span><span class="v" style="color:var(--board-de)">Germany (Chancenkarte)</span></div>
+      <div class="b-stat"><span class="k">SECONDARY</span><span class="v au" style="color:var(--board-au)">Australia (482 sponsor)</span></div>
+      <div class="b-stat"><span class="k">CORPUS TARGET</span><span class="v">₹17-22L by Y5</span></div>
+      <div class="b-stat"><span class="k">FIGURES VERIFIED</span><span class="v">Jun 2026</span></div>
+    </div>
+  </div>
+</header>
+
+<nav>
+  <div class="wrap">
+    <div class="tabs" role="tablist" id="tabbar">
+      <button class="tab on" data-t="overview">Overview</button>
+      <button class="tab" data-t="profile">Profile</button>
+      <button class="tab" data-t="education">Education</button>
+      <button class="tab" data-t="countries">Countries &amp; Visas</button>
+      <button class="tab" data-t="skills">Skills</button>
+      <button class="tab" data-t="projects">20 Projects</button>
+      <button class="tab" data-t="resources">Resources</button>
+      <button class="tab" data-t="certs">Certifications</button>
+      <button class="tab" data-t="german">German</button>
+      <button class="tab" data-t="jobs">Jobs &amp; Strategy</button>
+      <button class="tab" data-t="money">Money</button>
+      <button class="tab" data-t="daily">Daily Plan</button>
+      <button class="tab" data-t="plan">Action Plan</button>
+      <button class="tab" data-t="checklist">Checklist</button>
+    </div>
+    <div class="navprog-row">
+      <div class="navprog" style="flex:1"><i id="navbar-fill"></i></div>
+      <span class="pct" id="navbar-pct">0% executed</span>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<!-- ================= OVERVIEW ================= -->
+<section id="overview" class="on">
+  <p class="eyebrow">Mission brief</p>
+  <h2>One file. Five years. Two runways, in this order.</h2>
+  <p class="sub">This page is the working document for a hardworking, consistent 30-year-old starting from zero technical baseline: no Python, no portfolio, no English score, no AI tools yet. The plan is honest about that starting point and built around it, not around a pretend head start. It is meant to be re-read every Sunday, not once.</p>
+
+  <div class="callout go"><b>The verdict, sharp:</b> Germany is the <b>primary</b> target, not the secondary. Two reasons that both matter more than personal preference. <b>(1) Age cliff.</b> Australia's age points drop from 30 to 25 the day you turn 33, which lands around mid-2029 — exactly inside what would be your invitation window. The points-tested 190/491 route is structurally closing on you before you even reach it. <b>(2) Zero baseline.</b> Germany's Chancenkarte is age-agnostic, has no points contest, and accepts B2 English in lieu of German A1. You can land in Germany on a job-seek visa and look for work on the ground. Australia stays alive as a secondary runway through 482 employer sponsorship only, which is also age-agnostic but requires you to convince an offshore employer to sponsor a candidate with no AU work history. That is a harder ask from zero baseline; doable, but parallel to the German push, not ahead of it.</div>
+
+  <h3>The five years at a glance</h3>
+  <div class="years">
+    <div class="yr"><span class="y">Y1 · 2026-27</span><b>Foundation (6 months)</b><p>CS50P + Git + Claude API + first throwaway scripts. IELTS/PTE 7+. First tech-adjacent job/freelance gig if currently outside the field. 2 starter projects shipped. ₹1.5-2L saved.</p></div>
+    <div class="yr"><span class="y">Y2 · 2027-28</span><b>Builder identity</b><p>Python + APIs functional. AWS CCP cert. n8n + Power BI. German A1→B1 (Chancenkarte gate). First paid foreign client. 4 public projects. ₹4-6L total.</p></div>
+    <div class="yr"><span class="y">Y3 · 2028-29</span><b>Deep tech + paperwork</b><p>RAG + agents shipped. ZAB recognition done. German B1 certified. anabin checked. Blocked-account funding plan started. 6+ projects live. ₹9-12L total.</p></div>
+    <div class="yr"><span class="y">Y4 · 2029-30</span><b>Application + entry</b><p>Chancenkarte lodged (€75) + blocked account funded (€13,092). Arrive Germany. Job hunt on the ground. Or parallel: 482 sponsor offer secured. ₹15-19L total.</p></div>
+    <div class="yr"><span class="y">Y5 · 2030-31</span><b>Conversion + PR clock</b><p>Skilled Worker visa (§18a/b) secured from Chancenkarte conversion. German B2 in progress. Or AU 482 active with PR via 186 at 2-year mark. ₹17-22L deployed.</p></div>
+  </div>
+
+  <h3>Start this week, in this order</h3>
+  <ul class="tick go">
+    <li><b>Create the public GitHub profile</b> with a professional username, add a short README. Don't push code yet — that comes in Month 3. Claim the name now so future-you doesn't end up with a username with three digits in it.</li>
+    <li><b>Enrol in CS50P this week.</b> Free, on edX and YouTube. This is your Foundation Block backbone for the next six months. Lectures 1-2 done by Sunday. No tutorials skipped, no "I'll come back to that problem set."</li>
+    <li><b>Decide IELTS vs PTE this month, book the real exam for Sep-Nov 2026.</b> Sit a free mock on both this weekend; commit to one. Nothing visa-related unlocks until the English score exists. From a zero baseline, English is the single highest-ROI Year 1 spend.</li>
+    <li><b>Open a separate migration savings account</b> with auto-transfer of ₹5-10K per month (₹3-5K if income is tight; the discipline matters more than the figure). Name the account "Germany 2030." Money with a name does not get spent.</li>
+    <li><b>Update LinkedIn now.</b> Headline becomes "Career Transitioning into AI Operations · Learning in public." Open profile, professional photo, one post per fortnight from Month 2. Visibility starts at zero baseline too; build it from day one.</li>
+    <li><b>Read the Countries tab once, fully.</b> Then forget visas until your English score exists. Visa obsession before an English score is the single most common way zero-baseline applicants burn Year 1.</li>
+  </ul>
+
+  <h3>How this plan differs from a standard 5-year migration plan</h3>
+  <div class="callout info" style="margin-bottom:14px"><b>The structural choices, made up front:</b> Foundation Block is 6 months not 3 (zero baseline cannot be compressed; pretending otherwise creates a Month-4 wall). Projects are retargeted to <b>8 core + 4 stretch</b>, not 12+8, because evening hours after a full-time job over 5 years from zero realistically buys 8 deep projects, not 20. Germany leads, not follows, because Chancenkarte does not care how old you are and the AU points cliff does. German learning starts in Year 1 (Month 7), not Year 2 — B1 certified by end of Year 2 is the Chancenkarte gate and it takes 18 months from zero. The Australia track keeps 482 alive as a parallel pipeline, but 190/491 points-tested is honestly noted as a long-shot only worth pursuing if your points stack ever clears 90+.</div>
+  <div class="grid2">
+    <div class="card de"><h4>Germany leads, Australia parallels</h4><p>Chancenkarte is the easiest legal entry either country offers a zero-baseline applicant. Move first, look for work on the ground in your strongest market (€55-65K automation/ops roles). Australia 482 stays alive as a 24-30 month cultivation pipeline, not as a points lottery.</p></div>
+    <div class="card"><h4>Foundation Block is 6 months, not 3</h4><p>From zero, CS50P takes 12 weeks alone if done properly. Add Git fluency, basic Excel and SQL, plus a working API script you wrote yourself, and that is 6 months minimum. The Month-6 exit test gate is non-negotiable.</p></div>
+    <div class="card"><h4>2026 figures, not 2024 ones</h4><p>Chancenkarte €13,092 blocked account, €75 fee, Blue Card €50,700 / €45,934, ZAB Statement of Comparability €208. AU CSIT AUD 79,499 from 1 Jul 2026, 482 fee AUD 3,210. Germany's 3-year fast-track citizenship was abolished in 2025; plan on 5 years to naturalisation.</p></div>
+    <div class="card"><h4>8 core projects, honestly scoped</h4><p>P01-P03 in Year 1 (beginner, on dummy data). P04-P06 in Year 2 (intermediate, ideally one for a paying client). P07-P08 in Year 3 (advanced, RAG + agents). P09-P12 are stretch goals — reach them only if Year 2 freelance creates real client demand. Eight deep beats twenty shallow in every interview.</p></div>
+    <div class="card de"><h4>German starts in Year 1, not Year 2</h4><p>Because Germany is primary, B1 certified by end of Year 2 is the Chancenkarte gate. That requires 18 months of consistent 30-40 min/day from Month 7 of Year 1. Starting in Y2 means failing the gate in Y3 and losing a year.</p></div>
+    <div class="card au"><h4>Australia 482 as a parallel cultivation pipeline</h4><p>Not a Year 4 checkbox. The "offshore candidate with no AU history" problem requires 24+ months of structured outreach: visibility groundwork → foreign client reference → 50-company sponsor research → warm conversations → value-first delivery → sponsorship conversation. Started Year 1 Q4, not Year 4 Q1.</p></div>
+    <div class="card info"><h4>The education question, answered</h4><p>Standard 5-year plans skip whether you should do an MBA, IGNOU, Master's, or Business Analytics degree. The Education tab answers it: target jobs directly, with one specific Plan B trigger that opens the German student-visa route if Y2 outcomes are weak.</p></div>
+    <div class="card"><h4>Honest corpus math</h4><p>Without an existing tech salary, the savings ladder is leaner: ₹1.5-2L → ₹4-6L → ₹9-12L → ₹15-19L → ₹17-22L. The Germany blocked account (₹14L) returns to you as monthly living money, so true sunk cost is far less than the headline corpus number.</p></div>
+    <div class="card warn"><h4>Checklist persistence + portable backup</h4><p>localStorage on one device is a single point of failure for a 5-year plan. The Checklist tab supports export to JSON (date-stamped) and import on a new device. Use it before any laptop change or browser reset.</p></div>
+  </div>
+
+  <div class="callout warn"><b>The one deadline that is biological, not bureaucratic:</b> you turn 33 in 2029. Australian age points drop from 30 to 25 on that birthday. By Year 4 (the typical invitation window), you are already on the lower band. Every quarter of delay in Year 1 is a quarter of risk on Australia entirely, and Germany has its own time pressure too: the 5-year naturalisation clock only starts after you land. Treat Year 1 with that urgency, then never look back at the calendar except quarterly.</div>
+</section>
+
+<!-- ================= PROFILE ================= -->
+<section id="profile">
+  <p class="eyebrow">Honest position</p>
+  <h2>Profile analysis</h2>
+  <p class="sub">Your actual competitive position entering this plan: age 30 in June 2026, no technical baseline (no Python, no AI tools, no portfolio, no GitHub), no foreign work experience, no English exam score yet. Two stated edges: you are hardworking and consistent. That is enough to make this plan work, but only if it is honestly mapped against the gaps. No sugar, no doom.</p>
+
+  <div class="grid2">
+    <div class="card go"><h4>Strengths</h4>
+      <ul class="tick go">
+        <li><b>Discipline is the single strongest predictor</b> of completing a 5-year self-taught technical transition. Most people quit by Month 4 of the Foundation Block. Hardworking + consistent, lived out daily, is exactly the input this plan compounds on.</li>
+        <li>30 is mature, not late. You are at the median age of European Skilled Worker visa applicants and well within the working age in both target markets.</li>
+        <li>You enter the field at a real inflection: "AI Operations" is formalising as a job family in 2025-27. Career switchers from non-technical backgrounds are explicitly visible in this hiring lane (unlike, say, becoming a senior backend engineer from zero, which would not be realistic in 5 years).</li>
+        <li>Germany's Chancenkarte (since June 2024) was built precisely for profiles like yours: degree-holding mid-career applicants who want to job-hunt on the ground. The system already has a slot for you.</li>
+        <li>Zero baseline also means zero bad habits. You will learn modern Python, modern Git, modern API patterns from day one, with no legacy 2015-era tool muscle to unlearn.</li>
+      </ul>
+    </div>
+    <div class="card de"><h4>Weaknesses</h4>
+      <ul class="tick de">
+        <li><b>Zero technical baseline is the binding constraint.</b> Every other gap on this list flows from it. Six months of Foundation Block (CS50P + Git + Real Python + first API script) is mandatory before any portfolio work.</li>
+        <li>No English exam score. Every visa pathway in both countries is closed until one exists.</li>
+        <li>No public portfolio means recruiters have nothing to look at. Internal work nobody can see is worth almost nothing in an international job search.</li>
+        <li>Age cliff: 30 → 33 → 25 AU age points lands inside Year 4. The 190/491 points-tested route is effectively closed for you, structurally, before you start. This narrows the AU strategy to 482 sponsor only.</li>
+        <li>If currently in a non-technical job, your resume signals "career switcher with no field experience" until Year 2-3 evidence lands. The headline and projects have to do the repositioning aggressively.</li>
+      </ul>
+    </div>
+    <div class="card info"><h4>Opportunities</h4>
+      <ul class="tick">
+        <li>Germany's Chancenkarte is age-agnostic, has no points contest, and accepts B2 English in lieu of A1 German. It is the easiest legal entry either country offers a zero-baseline applicant.</li>
+        <li>n8n / RAG / agent skills are scarce in DE and AU mid-market SMEs in 2026. Career switchers with shipped projects are being hired here precisely because the supply of "AI ops people with degrees + a Python career history" does not yet exist. The market is hiring on evidence, not pedigree.</li>
+        <li>Australia 482 employer sponsorship is age-agnostic. If you cultivate the pipeline from Year 1 Q4 (not Year 4), the offshore-sponsor problem becomes tractable.</li>
+        <li>Remote freelance work for foreign clients in Year 2-3 builds the one thing money cannot buy from India: a foreign reference. ₹15-40K/month gigs on Upwork AU/EU filter or via warm intros are realistic by Year 2 if the portfolio is shipping.</li>
+        <li>German student visa is a strong Plan B (€0-3K tuition + €13K/yr living). The 18-month post-study job-seek permit and "recent graduate" Blue Card threshold (€45,934) make it a structurally easier landing if outcomes are weak by Year 2 end.</li>
+      </ul>
+    </div>
+    <div class="card"><h4>Risks</h4>
+      <ul class="tick warn">
+        <li><b>Motivation collapse around Month 4-6.</b> The Foundation Block has no portfolio output by design, and that is exactly when self-taught learners quit. The plan survives only if the Month-6 exit test is treated as a hard gate.</li>
+        <li>Age cliff at 33: every quarter lost in Year 1 narrows the Australia option. Eight months late on the English exam means the AU 482 pipeline starts in Year 2, not Year 1 Q4.</li>
+        <li>German language risk: B1 from zero takes 18 months of consistent practice. Dropping the daily 30 min for "one busy week" twice a year breaks the timeline and the gate.</li>
+        <li>Income risk: if currently in a low-paying job or freelancing, the ₹5-10K/month savings rate is fragile. A single ₹50K medical event or family obligation can pause the plan for 6 months. The emergency fund is non-negotiable.</li>
+        <li>Immigration policy churn in both countries is real and rising. Re-verify thresholds before any irreversible spend. The dual-runway design exists precisely for this.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>How each weakness gets neutralised</h3>
+  <div class="tblwrap"><table>
+    <tr><th>Weakness</th><th>Fix</th><th>Deadline</th></tr>
+    <tr><td>Zero technical baseline</td><td>6-month Foundation Block: CS50P (Harvard, free) + Git Branching + Real Python's API tutorial + a 10-line Claude API script written by you. The Month-6 exit test is the gate; do not skip ahead.</td><td class="n">M1-M6</td></tr>
+    <tr><td>No English score</td><td>IELTS Academic or PTE Academic. Target band 7+ each (PTE 65+ each). Highest-ROI Year 1 spend after the Foundation Block courses (which are free).</td><td class="n">Exam by M7-9</td></tr>
+    <tr><td>No public portfolio</td><td>GitHub repo created Month 1 (no code yet); first real project (P01) shipped Month 9-10 after Foundation Block closes; one documented project per quarter from there.</td><td class="n">Repo M1, P01 by M10</td></tr>
+    <tr><td>Age cliff (AU side)</td><td>Skip the 190/491 lottery entirely. Focus AU effort on 482 sponsor cultivation starting Y1 Q4, with primary effort on Germany.</td><td class="n">Decision recorded M3</td></tr>
+    <tr><td>"Career switcher" signal</td><td>LinkedIn headline becomes "Career Transitioning into AI Operations · Learning in public" from Month 1, then "AI Operations Specialist (Junior)" from Year 2 once 4 projects ship. Resume leads with projects, not roles.</td><td class="n">M1 + Y2 transition</td></tr>
+    <tr><td>If currently in unrelated work</td><td>Year 1 goal: a job change into anything tech-adjacent — junior automation, ops analyst, data coordinator, AI-tools support. Even at flat salary, the resume context shift compounds. By end of Year 2, the freelance + day-job combo should add up to "I work in this field," not "I'm trying to."</td><td class="n">M9-M14 (post-cert)</td></tr>
+  </table></div>
+
+  <h3>Age curve · the load-bearing assumption (fill once, re-read every quarter)</h3>
+  <p class="sub">Every Australian points calculation here assumes you are invited <b>before age 33</b>, and is honest about the fact that this is highly unlikely from a zero baseline in 4 years. The 30→25 cliff is the single biggest hidden risk on the AU side, and the reason Germany is primary.</p>
+  <div class="tblwrap"><table>
+    <tr><th>Milestone</th><th>Calendar</th><th>Your age (write it)</th><th>AU age points</th><th>Action if cliff is close</th></tr>
+    <tr><td>English exam</td><td class="n">Sep-Nov 2026</td><td class="n">30</td><td class="n">30 (under 33)</td><td>Lock this exam window; every month slipped narrows everything</td></tr>
+    <tr><td>Foundation Block exit test</td><td class="n">Nov-Dec 2026</td><td class="n">30</td><td class="n">30</td><td>If failed at M6, extend by 2 months max. Beyond that, retake CS50P from scratch</td></tr>
+    <tr><td>First public project (P01)</td><td class="n">May-Jun 2027</td><td class="n">31</td><td class="n">30</td><td>If no project shipped by M12, the plan is at risk; rebook with yourself</td></tr>
+    <tr><td>Chancenkarte qualifying (B1 + ZAB)</td><td class="n">Jun-Dec 2028</td><td class="n">32</td><td class="n">30</td><td>This is the gate that makes Germany possible. Miss it and Year 3 becomes a German-only year</td></tr>
+    <tr><td>Chancenkarte lodged</td><td class="n">Mid-2029 to Mid-2030</td><td class="n">33-34</td><td class="n">25 (cliff)</td><td>You are now beyond AU points viability; Germany is the only real route. 482 stays alive but as a long shot</td></tr>
+    <tr><td>Arrived Germany / 482 secured</td><td class="n">2030-31</td><td class="n">34-35</td><td class="n">25</td><td>Naturalisation clock starts on arrival; B2 German on the ground over Y5-Y7</td></tr>
+  </table></div>
+  <div class="callout warn"><b>The trigger rule, written down now:</b> the day you turn 32 (mid-2028), formally freeze the AU 190/491 points-tested plan. Do not lodge an EOI. Do not pay for a skills assessment unless a 482 sponsor conversation is concretely open. The 482 path is age-agnostic; the 190/491 path is not. Germany continues regardless of age.</div>
+
+  <h3>Life events that quietly break 5-year plans</h3>
+  <p class="sub">Migration plans do not collapse because of policy churn; they collapse because life happens during the window. Acknowledge these once, not as worry items, as inputs.</p>
+  <div class="grid3">
+    <div class="card"><h4>Marriage</h4><p>For Germany, marriage is largely neutral on the visa side (spouse joins via dependent visa). For Australia 482, a partner with skilled occupation + competent English makes joint sponsorship easier but is not required. If marriage is plausible in Y2-Y4, confirm your partner's English level and qualification recognition before, not after.</p></div>
+    <div class="card"><h4>Parental health / family obligations</h4><p>The #1 stated reason mid-30s plans pause at Y3-Y4. Decide now whether a parent emergency triggers a 6-month delay (acceptable, write it down) or a full route change (which is also acceptable, but write it down). Do not improvise this in Y3.</p></div>
+    <div class="card"><h4>Current job exit / income gap</h4><p>If you are in a job you want to leave, write down the latest acceptable exit date (M12? M18?) and the income floor that triggers a search for the next role. Career switchers often quit too early or too late; both kill the savings ladder. Stay in the income-generating role until tech-adjacent work pays at least equivalent.</p></div>
+  </div>
+
+  <h3>The story you tell about the gap (if there is one)</h3>
+  <p class="sub">Most 30-year-olds entering this plan have something on the resume that needs framing: a career detour, a family business stint, a sabbatical, a non-relevant first decade of work. The frame matters more than the gap. Three versions to draft once and never improvise around.</p>
+  <details><summary>Resume framing (use one of these patterns)</summary><div class="body"><p>Pick the one closest to your actual history and rewrite verbatim. <i>Pattern A — career switcher:</i> "2014-2024 · [previous field, e.g. retail / operations / education / sales]. Progressively expanded responsibility from [entry role] to [final role]. Self-initiated transition into AI Operations in 2026 after recognising the workflow-automation gap in [previous field]." <i>Pattern B — family business / gap:</i> "2018-2025 · Family business operations, [city]. Managed [function]. Transitioned to AI Operations specialisation in 2026 to build a globally portable skillset." <i>Pattern C — multiple roles, no single thread:</i> "Mixed-experience operator: 8 years across [3-4 fields]. Consolidating into AI Operations specialisation from 2026."</p></div></details>
+  <details><summary>LinkedIn "About" paragraph (one version, edit lightly)</summary><div class="body"><p>"I am building a career in AI Operations: the people who turn LLMs, automation platforms and APIs into reliable internal systems for small-to-medium businesses. I am a deliberate career switcher — my first decade of work was in [field], and I am now applying that operations instinct to AI tooling. I publish what I build on GitHub and write about the process on LinkedIn. Open to remote contract work from Year 2, and to full-time roles in Germany / Australia from Year 4."</p></div></details>
+  <details><summary>Interview answer · the 30-second version</summary><div class="body"><p>"I am thirty. My first decade of work was in [field], and around 2025-26 I realised the automation work the field needed was already happening in AI Operations — I just wasn't in the room where it was being built. So in mid-2026 I deliberately transitioned: started with CS50P, built [project], shipped [project], and have been working in the field since [date]. The discipline from my previous work is the part that transferred; the technical depth is what the last [N] years have been about."</p><p style="margin-top:8px"><b>The one rule:</b> deliver this flat, with no apology in voice or words. There is nothing to apologise for. Career switchers who own the switch outperform 25-year-olds who hedge.</p></div></details>
+</section>
+
+<!-- ================= EDUCATION ================= -->
+<section id="education">
+  <p class="eyebrow">The unanswered question, answered honestly</p>
+  <h2>Do you need a Master's? Probably not — but the German M.Sc. is a real Plan B.</h2>
+  <p class="sub">For a zero-baseline 30-year-old career switcher, the standard "skip the Master's" advice still holds for the primary plan, but the German student-visa route shifts from "fallback" to "live secondary option" because of how the AU points cliff narrows your alternatives. Here is the full picture.</p>
+
+  <div class="callout go"><b>Primary verdict, unchanged:</b> target jobs directly. Australia gives a Bachelor's <span class="mono">15</span> points and a Master's the same <span class="mono">15</span>. Germany only needs your existing degree <b>recognised</b> via anabin / ZAB Statement of Comparability, which most Indian UGC-recognised bachelors achieve. Every rupee a Master's would absorb (₹2-5L for IGNOU, ₹35-50L for an AU Master's) produces more migration probability when spent on English exam, certifications, and the 6-month gap of foregone savings while studying. <b>The plan stays: target jobs directly, do not study first.</b></div>
+
+  <div class="callout de"><b>Secondary verdict, specific to your profile:</b> the German M.Sc. route is stronger for you than for most candidates. Reasons: (1) you have less to lose because there is no existing tech career to pause; (2) tuition is essentially free (€0-3K/yr) at public German universities, so the "Master's eats my corpus" problem mostly does not apply; (3) graduating in Germany unlocks the lower Blue Card threshold (€45,934 for recent grads) and an 18-month post-study job-seek permit; (4) for a career switcher with no relevant work history, a German Master's in Business Analytics, Information Systems or Computer Science gives you the legible signal that 5 years of self-taught GitHub projects do not. <b>Keep it as a live Plan B, with a written trigger to activate it.</b></div>
+
+  <h3>Decision table</h3>
+  <div class="tblwrap"><table>
+    <tr><th>Option</th><th>Cost</th><th>Time</th><th>AU points</th><th>DE value</th><th>Career signal</th><th>Verdict</th></tr>
+    <tr><td><b>No Master's: certs + portfolio</b> (this roadmap, primary)</td><td class="n">₹60-90K over 5 yrs</td><td class="n">parallel</td><td class="n">+0 (already 15)</td><td>Degree recognised; skills carry; Chancenkarte unlocks</td><td>Highest for AI ops hiring from zero baseline</td><td><span class="badge go">Recommended primary</span></td></tr>
+    <tr><td><b>German public-university M.Sc.</b> (English-taught: Business Analytics / Info Systems / Computer Science)</td><td class="n">Tuition ≈ €0-3K/yr + living ≈ €13K/yr</td><td class="n">2 yrs</td><td class="n">n/a</td><td><b>Very high:</b> 18-month job-seek permit after graduating + "recent graduate" Blue Card threshold €45,934 + on-the-ground German B1-B2</td><td>Strong: turns "career switcher" into "German-trained analyst"</td><td><span class="badge de">Live Plan B</span></td></tr>
+    <tr><td>IGNOU MBA / M.Com (distance)</td><td class="n">₹40-65K</td><td class="n">2-3 yrs</td><td class="n">+0</td><td>Marginal; recognised but adds little</td><td>Weak for AI ops; fine as a checkbox alongside the certs path</td><td><span class="badge dim">Optional hedge only</span></td></tr>
+    <tr><td>Online analytics credential (IIT-M BS/Diploma in Data Science)</td><td class="n">₹1-3L+</td><td class="n">2-4 yrs</td><td class="n">+0</td><td>Good if pivoting to pure data roles</td><td>Strong, but overlaps what certs already prove</td><td><span class="badge dim">Only if pure-data pivot</span></td></tr>
+    <tr><td>Australian Master's (onshore)</td><td class="n">AUD 60-90K (₹35-52L)</td><td class="n">2 yrs</td><td class="n">+5 AU study (+5 regional)</td><td>n/a</td><td>Brutal cost, 2026 student-route policy headwinds, no work rights upgrade afterwards</td><td><span class="badge warn">Avoid unless funded</span></td></tr>
+  </table></div>
+
+  <h3>The IGNOU question, specifically</h3>
+  <p class="sub">An IGNOU M.Com or MBA is cheap, UGC-recognised, and can run in the background. It will not add a single Australian point, will not change your German Chancenkarte eligibility, and will not by itself convince a German employer of anything. Do it only if (a) it costs you under ₹2K/month emotionally, (b) it never displaces a portfolio or English hour, and (c) you accept it is a hedge, not a lever. For most zero-baseline applicants the answer is no — the time it consumes is the time the Foundation Block and the portfolio actually need.</p>
+
+  <h3>Plan B trigger, written down now so future-you cannot fudge it</h3>
+  <div class="callout de"><b>If by June 2028 (end of Year 2)</b> you have: English score 7+ banked, German B1 cert in hand, 4+ public projects with READMEs, and either (i) zero foreign client work yet OR (ii) zero meaningful sponsor conversations on the AU side AND fewer than 5 active German job leads, <b>then open the German M.Sc. route formally:</b> apply Nov 2028-Jan 2029 for Winter 2029 intake via uni-assist (Business Analytics / Information Systems / Computer Science). Required: ZAB Statement of Comparability for your bachelor's (≈€208), IELTS 6.5-7 (already done), blocked account €13K/yr × 2. This converts your migration problem into a student-visa problem, which is structurally easier, and graduating in Germany in 2031-32 lands you in the Skilled Worker / Blue Card pipeline at age 35-36 with a German degree, on-the-ground German B2, and a recognised local employer story. The naturalisation clock starts on arrival as a student, not on conversion. Until this trigger fires, the answer to "should I do a Master's?" is no.</div>
+
+  <h3>The non-trigger version: stay primary, fortify the corpus</h3>
+  <p class="sub">If by June 2028 you have hit the Year-2 milestones cleanly — English 7+, German B1, 4+ projects, one foreign client reference, ₹4-6L saved — then the primary plan is working and the Plan B stays parked. Use Year 3 to deepen technical projects (RAG, agents, P07-P08) and fund the Chancenkarte blocked account (€13K = ₹14L), not to apply for a Master's. Two routes at once is one route divided.</p>
+</section>
+
+<!-- ================= COUNTRIES ================= -->
+<section id="countries">
+  <p class="eyebrow">Two runways, scored honestly for your specific profile</p>
+  <h2>Germany vs Australia, June 2026 edition</h2>
+  <p class="sub">Scored for a 30-year-old Indian bachelor's-degree holder with zero technical baseline, no English score yet, no German. Every threshold below is the figure in force now, with its source named so you can re-verify in one click later.</p>
+
+  <div class="grid2">
+    <div class="card de">
+      <h4>🇩🇪 Germany · total <span class="mono">66 / 90</span></h4>
+      <div class="score de">
+        <span>Immigration ease (Chancenkarte, age-agnostic)</span><span class="mono">8.5</span><div class="bar"><i style="width:85%"></i></div>
+        <span>AI-ops job market</span><span class="mono">6.5</span><div class="bar"><i style="width:65%"></i></div>
+        <span>Language barrier (10 = none)</span><span class="mono">3.0</span><div class="bar"><i style="width:30%"></i></div>
+        <span>Competition from Indian applicants</span><span class="mono">7.0</span><div class="bar"><i style="width:70%"></i></div>
+        <span>Cost of migration (blocked account = your money)</span><span class="mono">7.5</span><div class="bar"><i style="width:75%"></i></div>
+        <span>PR / citizenship pathway</span><span class="mono">7.0</span><div class="bar"><i style="width:70%"></i></div>
+        <span>Long-term career growth</span><span class="mono">7.0</span><div class="bar"><i style="width:70%"></i></div>
+        <span>Quality of life</span><span class="mono">7.5</span><div class="bar"><i style="width:75%"></i></div>
+        <span>Salary vs cost of living</span><span class="mono">5.5</span><div class="bar"><i style="width:55%"></i></div>
+      </div>
+      <p>Chancenkarte is age-agnostic, no points contest, B2 English accepted in lieu of A1 German. The job market behind it is 70-80% closed without B2 German, but Berlin/Munich English-first companies and remote-friendly SMEs remain a real opening. Blocked account returns to you as living money.</p>
+    </div>
+    <div class="card au">
+      <h4>🇦🇺 Australia · total <span class="mono">51 / 90</span></h4>
+      <div class="score au">
+        <span>Immigration ease (2026 reality + your age)</span><span class="mono">4.5</span><div class="bar"><i style="width:45%"></i></div>
+        <span>AI-ops job market</span><span class="mono">7.5</span><div class="bar"><i style="width:75%"></i></div>
+        <span>Language barrier (10 = none)</span><span class="mono">9.0</span><div class="bar"><i style="width:90%"></i></div>
+        <span>Competition from Indian applicants</span><span class="mono">4.0</span><div class="bar"><i style="width:40%"></i></div>
+        <span>Cost of migration</span><span class="mono">5.0</span><div class="bar"><i style="width:50%"></i></div>
+        <span>PR / citizenship pathway (482→186)</span><span class="mono">6.0</span><div class="bar"><i style="width:60%"></i></div>
+        <span>Long-term career growth</span><span class="mono">7.5</span><div class="bar"><i style="width:75%"></i></div>
+        <span>Quality of life</span><span class="mono">8.0</span><div class="bar"><i style="width:80%"></i></div>
+        <span>Salary vs cost of living</span><span class="mono">6.5</span><div class="bar"><i style="width:65%"></i></div>
+      </div>
+      <p>English is your working language and job titles translate cleanly, but the 33-year age cliff lands inside your invitation window, making 190/491 structurally closed. 482 employer sponsorship is age-agnostic but requires 24+ months of structured offshore cultivation from a zero-baseline candidate.</p>
+    </div>
+  </div>
+
+  <h3>🇩🇪 Germany: the three engines, ranked for you</h3>
+  <div class="grid3">
+    <div class="card de"><h4>1 · Chancenkarte (your primary entry)</h4>
+      <p><b>Your most realistic engine.</b> 12-month job-seek residence visa. Qualify via a recognised degree (direct route) <b>or</b> 6 points (age, experience, language). Baseline language: German A1 <b>or</b> English B2. Proof of funds <span class="mono">€13,092</span> (<span class="mono">€1,091</span>/month, 2026) in a blocked account; fee <span class="mono">€75</span>. Part-time work up to 20 h/week + 2-week job trials allowed. Follow-up card of up to 2 more years if you hold a qualifying offer. <b>No points lottery, no age cliff.</b></p>
+      <span class="badge go">Primary route</span><span class="badge dim">Move first, hunt on ground</span>
+    </div>
+    <div class="card de"><h4>2 · Skilled Worker visa §18a/b (your likely conversion)</h4>
+      <p>Once you land an offer matching your recognised qualification (anabin H+ university; ZAB Statement of Comparability ≈ <span class="mono">€208</span>), this is the realistic permit Chancenkarte converts into. No Blue-Card-level salary bar — pay must be standard for the role. Most €45-58K junior automation / ops roles route here. Settlement permit typically after ~3 years with pension contributions and German B1.</p>
+      <span class="badge info">Conversion target</span>
+    </div>
+    <div class="card de"><h4>3 · EU Blue Card (if salary clears)</h4>
+      <p>2026 thresholds: <span class="mono">€50,700</span> standard; <span class="mono">€45,934</span> for shortage occupations and IT specialists. Ops/coordinator roles for a first-job-in-Germany career switcher usually sit below this; senior AI/automation roles can clear it from Year 7-8 onwards. PR in <span class="mono">27</span> months (<span class="mono">21</span> with German B1). <b>Plan around Skilled Worker visa; treat Blue Card as a Year-7+ upgrade.</b></p>
+      <span class="badge dim">Year 7+ upgrade</span>
+    </div>
+  </div>
+  <div class="callout de"><b>Two honest 2026 corrections most blogs are still wrong about:</b> (1) Germany's 3-year fast-track citizenship was abolished in 2025; plan on <span class="mono">5 years</span> to naturalisation, dual citizenship still permitted. (2) Don't budget your starting German salary against the Blue Card; budget against the Skilled Worker visa. Most €45-58K career-switcher offers will use it, and that is fine — it has a clean PR path of its own.</div>
+
+  <h3>🇦🇺 Australia: the realistic engine (singular)</h3>
+  <div class="grid3">
+    <div class="card au"><h4>1 · Skills in Demand visa (482) — the only live route</h4>
+      <p><b>The route that ignores your age.</b> Employer sponsors you; no points test. Core Skills stream needs an occupation on the CSOL, <span class="mono">1+ yr</span> relevant experience, modest English (IELTS <span class="mono">5.0</span> overall), and pay of at least the Core Skills Income Threshold: <span class="mono">AUD 76,515</span> now, <span class="mono">AUD 79,499</span> for nominations lodged from <span class="mono">1 Jul 2026</span> (indexed yearly). Up to 4 years; PR via 186 after 2 years with the sponsor. Applicant fee <span class="mono">AUD 3,210</span>; most sponsor costs sit with the employer. <b>The catch: offshore zero-baseline candidates rarely get sponsored without 24+ months of cultivation.</b></p>
+      <span class="badge go">Parallel pipeline</span>
+    </div>
+    <div class="card au" style="opacity:.7"><h4>2 · State 190 / Regional 491 — structurally closed for you</h4>
+      <p><b>The route that does not survive the age cliff.</b> Points-tested PR (190) or regional provisional → PR via 191 (491, +15 points). Honestly modelled: with no STEM degree, no foreign experience, and a 30→25 age points drop at 33, your achievable points stack realistically sits around 55-70 at the time you would be lodging — below the 2025-26 invitation floor for most non-healthcare occupations. Pursue only if your stack ever genuinely clears 90+ after a positive skills assessment, NAATI CCL, and Superior English.</p>
+      <span class="badge warn">Long shot only</span>
+    </div>
+    <div class="card au" style="opacity:.7"><h4>3 · ENS 186 — the conversion after 482</h4>
+      <p><b>The PR landing after a successful 482.</b> Direct employer-nominated permanent residence, normally after 2 years with your sponsor. Same CSIT salary floor applies. This is how the 482 engine ends in a passport-track outcome: 482 (2 yrs) → 186 (PR) → citizenship after 4 years of residence including 12 months as PR. Only relevant if the 482 pipeline lands.</p>
+      <span class="badge dim">Year 6-7 conversion</span>
+    </div>
+  </div>
+
+  <h3>Your realistic Australian points, modelled honestly (not optimistically)</h3>
+  <div class="tblwrap"><table>
+    <tr><th>Factor</th><th>Your likely claim (~2029 EOI if you ever lodge)</th><th>Points</th></tr>
+    <tr><td>Age</td><td>You will be 33-34 at any plausible invitation. The cliff has already fired.</td><td class="n">25</td></tr>
+    <tr><td>English</td><td>Proficient (IELTS 7 / PTE 65 each) vs Superior (IELTS 8 / PTE 79 each)</td><td class="n">+10 / +20</td></tr>
+    <tr><td>Qualification</td><td>Bachelor's degree (B.Com / equivalent). A Master's would add nothing here.</td><td class="n">+15</td></tr>
+    <tr><td>Overseas skilled employment</td><td>Years your assessor counts as <i>skilled in the nominated occupation</i>: realistically 1-2 counted by 2029 from a 2026 start (assessors often deduct early career-switch years)</td><td class="n">0 (under 3 yrs)</td></tr>
+    <tr><td>NAATI CCL (Hindi)</td><td>Community-language test, ~AUD 220, valid 3 years</td><td class="n">+5</td></tr>
+    <tr><td>Nomination</td><td>State 190 / Regional 491</td><td class="n">+5 / +15</td></tr>
+    <tr><td>Partner status</td><td>Single +10 · skilled partner +10 · partner with competent English +5 · partner with neither 0</td><td class="n">0-10</td></tr>
+    <tr><td><b>Realistic range</b></td><td>Proficient English, 190 nomination, single, NAATI CCL → ~70. Superior English + 491 + skilled partner → ~90. The latter requires every factor to break right.</td><td class="n"><b>60-90</b></td></tr>
+  </table></div>
+  <div class="callout warn"><b>What this table actually says:</b> the AU points-tested route is not a serious path for you. The honest 60-70 range is below invitation thresholds for most non-healthcare occupations in 2025-26 rounds, and the AU points reform expected in 2026-27 may raise floors further. Pour Australian effort into the 482 pipeline (covered in the Jobs tab) and let the points-tested track stay parked.</div>
+
+  <h3>Verify before every irreversible step</h3>
+  <ul class="tick">
+    <li><b>Germany:</b> <a href="https://www.make-it-in-germany.com/en" target="_blank" rel="noopener">make-it-in-germany.com</a> (Chancenkarte self-check), <a href="https://anabin.kmk.org" target="_blank" rel="noopener">anabin.kmk.org</a> (university H+ status), <a href="https://www.kmk.org/zab" target="_blank" rel="noopener">kmk.org/zab</a> (Statement of Comparability), the <a href="https://india.diplo.de" target="_blank" rel="noopener">German Missions in India portal</a> for appointment rules and current fees.</li>
+    <li><b>Australia:</b> <a href="https://immi.homeaffairs.gov.au" target="_blank" rel="noopener">immi.homeaffairs.gov.au</a> (points calculator, fees, CSOL), <a href="https://www.vetassess.com.au" target="_blank" rel="noopener">vetassess.com.au</a>, <a href="https://www.acs.org.au" target="_blank" rel="noopener">acs.org.au</a>, each state's migration site, <a href="https://www.mara.gov.au" target="_blank" rel="noopener">mara.gov.au</a> for agents.</li>
+    <li>Rule: numbers on this page were true in June 2026. Before paying any fee above ₹10K, open the official source and confirm the figure that day.</li>
+  </ul>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section id="skills">
+  <p class="eyebrow">What to learn, in what order, from zero</p>
+  <h2>The skill stack, ranked</h2>
+  <p class="sub">All fifteen skills, ranked by how much each moves your probability of a foreign offer from a zero-baseline start. Tier 1 is non-negotiable. Tier 2 is what makes you hard to replace once Tier 1 is in. Tier 3 is context, learned cheaply once Tiers 1-2 exist. German is added as a parallel Tier 1 track because the primary route is the Chancenkarte.</p>
+
+  <div class="tblwrap"><table>
+    <tr><th>#</th><th>Skill</th><th>Tier</th><th>When</th><th>Why it ranks here</th></tr>
+    <tr><td class="n">01</td><td><b>Python</b></td><td><span class="badge go">T1</span></td><td class="n">M1-M24</td><td>The substrate under every serious automation, agent and data task. From zero, this takes 6 months for fluency and 12-18 for real working competence. Without it you stay a tool-user; with it you become a builder.</td></tr>
+    <tr><td class="n">02</td><td><b>English exam (IELTS / PTE)</b></td><td><span class="badge go">T1</span></td><td class="n">M1-M9</td><td>Gate for every visa pathway in both countries. Zero technical work happens before this is booked. From a working-English baseline, 4-6 months of prep typically lands a 7+ band.</td></tr>
+    <tr><td class="n">03</td><td><b>Git &amp; GitHub, properly</b></td><td><span class="badge go">T1</span></td><td class="n">M1-M3</td><td>Branches, PRs, READMEs, Actions basics. Your portfolio lives here; sloppy Git hygiene silently discredits good projects. Learn the model in week 1 of Foundation Block, deepen over the next 6 months.</td></tr>
+    <tr><td class="n">04</td><td><b>German (A1 → B1 → B2)</b></td><td><span class="badge go">T1</span></td><td class="n">M7-M30</td><td>Because Germany is your primary route, B1 by end of Year 2 is the Chancenkarte gate. Starting in Y2 means failing the gate in Y3. From zero, B1 needs 18 months of consistent 30-40 min/day.</td></tr>
+    <tr><td class="n">05</td><td><b>APIs: REST, webhooks, auth</b></td><td><span class="badge go">T1</span></td><td class="n">M4-M12</td><td>The connective tissue of all automation. Reading API docs fluently is the single most underrated employable skill on this list, and it is what your first portfolio project will prove.</td></tr>
+    <tr><td class="n">06</td><td><b>SQL</b></td><td><span class="badge go">T1</span></td><td class="n">M9-M15</td><td>Every ops/analyst JD abroad asks for it. Two months of effort, permanent payoff, frequently interview-tested. Start after Foundation Block closes.</td></tr>
+    <tr><td class="n">07</td><td><b>n8n</b></td><td><span class="badge go">T1</span></td><td class="n">M10-M24</td><td>Closest to where junior automation jobs hire, fastest portfolio wins, huge SME demand in DE/AU, self-hostable (which enterprises love). This is your first "real tool" after Foundation Block.</td></tr>
+    <tr><td class="n">08</td><td><b>Prompt &amp; context engineering</b></td><td><span class="badge info">T2</span></td><td class="n">M6-ongoing</td><td>You will already do this casually with Claude and ChatGPT; formalise it: evals, structured outputs, tool use, system-prompt design. Document it publicly in P02 and P03.</td></tr>
+    <tr><td class="n">09</td><td><b>Data analytics (Excel → pandas)</b></td><td><span class="badge info">T2</span></td><td class="n">M12-M24</td><td>Turns intuition into evidence: every project gets a measured outcome, every interview gets numbers. Excel first (cheap dignity), pandas second (real leverage).</td></tr>
+    <tr><td class="n">10</td><td><b>AI Agents (function calling, MCP, LangGraph/CrewAI)</b></td><td><span class="badge info">T2</span></td><td class="n">M25-M40</td><td>The 2026-28 differentiator. Companies have models; they lack people who can wire them into reliable multi-step workflows. Wait for Year 3 — agents on top of a shaky Python foundation produce broken portfolio code.</td></tr>
+    <tr><td class="n">11</td><td><b>RAG (embeddings, vector DBs, retrieval design)</b></td><td><span class="badge info">T2</span></td><td class="n">M25-M40</td><td>The default enterprise AI pattern. Knowing chunking, retrieval quality and evaluation puts you above 90% of "AI enthusiasts" with a basic ChatGPT subscription. Year 3 territory.</td></tr>
+    <tr><td class="n">12</td><td><b>Power BI</b></td><td><span class="badge info">T2</span></td><td class="n">M20-M28</td><td>The dashboard lingua franca of DE/AU mid-market and enterprise. Microsoft-heavy German market makes this especially valuable. PL-300 cert optional but recognised.</td></tr>
+    <tr><td class="n">13</td><td><b>Cloud basics (AWS)</b></td><td><span class="badge info">T2</span></td><td class="n">M14-M22</td><td>Enough to deploy what you build: IAM, S3, Lambda, a VM for n8n. The Cloud Practitioner cert makes it legible to recruiters and is the most globally portable cert on this whole page.</td></tr>
+    <tr><td class="n">14</td><td><b>Make + Zapier (translation only)</b></td><td><span class="badge dim">T3</span></td><td class="n">M18, 1-2 weekends each</td><td>Same mental model as n8n with a different skin. Learn enough to translate; clients and employers vary in platform. Never your headline skill.</td></tr>
+    <tr><td class="n">15</td><td><b>Linux CLI + Docker basics</b></td><td><span class="badge dim">T3</span></td><td class="n">M28-M32</td><td>Needed the day you self-host n8n or deploy an agent for a client. Two focused weeks, learned just-in-time.</td></tr>
+  </table></div>
+
+  <h3>Foundation block · months 1-6 (extended for zero baseline)</h3>
+  <p class="sub">From a true zero baseline, six months is not optional. CS50P alone is 12 weeks if done properly with all problem sets. Add Git fluency, basic Excel hygiene, the requests library, and a working API script you wrote yourself, and you are at six months minimum. These are pure fundamentals with no portfolio output, and that is by design. Pushing P01 in Month 3 with shaky fundamentals produces a project you cannot defend in interviews. Do not skip ahead.</p>
+  <div class="grid3">
+    <div class="card go"><h4>Learn (M1-M6)</h4><p>CS50P all 10 weeks with problem sets · <a href="https://learngitbranching.js.org" target="_blank" rel="noopener">Learn Git Branching</a> · <a href="https://skills.github.com" target="_blank" rel="noopener">GitHub Skills</a> intro · <a href="https://automatetheboringstuff.com" target="_blank" rel="noopener">Automate the Boring Stuff</a> chapters 1-9 · what an API mechanically is (Real Python's API tutorial) · Excel from "I open it sometimes" to "I can write a SUMIFS and a pivot table" · the Claude API in 10 lines of your own code, run from your laptop, not from a UI · English exam prep daily in parallel.</p></div>
+    <div class="card go"><h4>Build (M1-M6)</h4><p>Nothing portfolio-grade yet. Tiny throwaway scripts only, all in a private "scratch" repo: a 20-line script that hits the Claude API and prints a response, a script that reads a CSV and writes a filtered CSV, a script that calls a public API (weather, news) and saves output, a Git repo with three commits and one branch successfully merged. The point is mechanical fluency, not output.</p></div>
+    <div class="card go"><h4>Exit test (end of M6)</h4><p>Open a blank file. Write a Python script that: reads a CSV, calls the Claude API for each row with a structured prompt, parses the JSON response, writes the result to a new CSV. Without a tutorial open. Without an LLM writing the core logic for you. If you cannot do this at month 6, extend the block by 2 more months — do not "push through" to projects. The Foundation Block is the load-bearing wall.</p></div>
+  </div>
+
+  <h3>Beginner project block · months 7-12</h3>
+  <div class="grid3">
+    <div class="card go"><h4>Learn</h4><p>SQL fundamentals (SQLBolt → Mode SQL) · n8n core nodes · Python deepening (requests, error handling, working with real APIs) · LinkedIn rhythm: 1 post/week · German A1 starts at M7 if you have not started already.</p></div>
+    <div class="card go"><h4>Build</h4><p>P01 (CSV-to-Sheet Automation Engine) — your first real portfolio project, on dummy data. P02 (Public-API Tracker) — calls a public API on a schedule, logs to a database. P03 (Document Q&amp;A v1) — first taste of LLM-over-files, very basic. Each rebuilt by you line by line; LLM allowed as pair programmer only if every line can be explained back.</p></div>
+    <div class="card go"><h4>Exit test (end of M12)</h4><p>English 7+ banked · 2 public repos with READMEs that another developer could follow · you can write a Python script that calls an API and writes to a database without a tutorial open and without LLM assistance for the core logic · German A1 reached.</p></div>
+  </div>
+
+  <h3>Intermediate roadmap · months 13-30</h3>
+  <div class="grid3">
+    <div class="card info"><h4>Learn</h4><p>Python for automation (requests, pandas, error handling, scheduling) deeply · REST/webhooks at production depth · AWS Cloud Practitioner · Power BI · Make + Zapier translation weekends · German A2 → B1 (B1 cert at M26-30).</p></div>
+    <div class="card info"><h4>Build</h4><p>P04, P05, P06: a workflow automation, a research aggregator agent, a small RAG over public docs. First paid freelance or pro-bono external delivery (Upwork EU filter, warm intros, or a friend's small business).</p></div>
+    <div class="card info"><h4>Exit test (end of M30)</h4><p>One foreign or external client reference banked · AWS cert on LinkedIn · German B1 certified · you can design a 15-node n8n workflow with retries and logging from a blank canvas.</p></div>
+  </div>
+
+  <h3>Advanced roadmap · months 31-48</h3>
+  <div class="grid3">
+    <div class="card de"><h4>Learn</h4><p>LangGraph/CrewAI agent patterns · MCP servers · vector DBs (Pinecone/pgvector) · RAG evaluation (RAGAS-style) · Docker + a VPS · interview-grade system explanation · German B1 → B2 (target B2 just before move).</p></div>
+    <div class="card de"><h4>Build</h4><p>P07, P08: production-feel agentic systems, an eval harness for the RAG project. Quality over count; four deep beats eight shallow. P09-P12 only if a real client is funding the build.</p></div>
+    <div class="card de"><h4>Exit test (end of M48)</h4><p>You can whiteboard a multi-step agent system, defend its failure modes verbally, and show a public repo where you actually shipped one. German B1 minimum, B2 in progress. Chancenkarte application files prepared.</p></div>
+  </div>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section id="projects">
+  <p class="eyebrow">Proof of work</p>
+  <h2>12 portfolio projects · 8 core, 4 stretch</h2>
+  <p class="sub">Ordered by year and difficulty. The honest target for a zero-baseline career switcher shipping in evenings and weekends from a full-time job is <b>8 deep, polished, README'd projects across 5 years</b>, not 20. Projects 09-12 stay listed as stretch goals because they become realistic if Year 2-3 freelance work creates client problems to solve, but they are bonus, not requirement. Eight projects shipped deeply outperform sixteen shipped shallowly in every single interview. Every project here is buildable on dummy or public data — none require employer context — and every README follows the same skeleton: Problem → What I built → Stack → Outcome with a number → What I would do differently.</p>
+  <div class="callout info"><b>The 8 core (non-negotiable, ship these):</b> P01, P02, P03 (Year 1 · beginner) · P04, P05, P06 (Year 2 · intermediate) · P07, P08 (Year 3 · advanced). <b>The 4 stretch (only if Year 2-3 freelance creates the demand):</b> P09, P10, P11, P12. Stop at 8 if life happens; reach for 10-12 only if real client problems are funding the build.</div>
+  <div class="proj">
+    <div class="pcard l1"><div class="ph"><h4>CSV-to-Sheet Automation Engine</h4><span class="pid">P01 · Y1 (M7-10) · BEGINNER</span></div><p>A Python script that reads any CSV, applies configurable filters and transformations, calls the Claude API to enrich each row (categorisation, summarisation, classification), and writes the result to Google Sheets or a clean output CSV. Public sample data. Your first real project after Foundation Block closes.</p><span class="badge dim">Python</span><span class="badge dim">Claude API</span><span class="badge dim">Sheets API</span><span class="badge go">Fast win</span></div>
+    <div class="pcard l1"><div class="ph"><h4>Public-API Tracker with Daily Digest</h4><span class="pid">P02 · Y1 (M10-12) · BEGINNER</span></div><p>Polls a public API (weather, news, hacker news, GitHub trending, exchange rates — your pick) on a schedule, stores results, runs basic anomaly detection, and emails or Slacks a daily digest. Teaches scheduling, persistence, error handling, and "running things that survive overnight."</p><span class="badge dim">Python</span><span class="badge dim">cron / GitHub Actions</span><span class="badge dim">SQLite</span><span class="badge go">Proves reliability</span></div>
+    <div class="pcard l1"><div class="ph"><h4>Document Q&amp;A v1 — single-file LLM tool</h4><span class="pid">P03 · Y1 (M11-12) · BEGINNER</span></div><p>Upload a PDF or text file → ask questions → get answers with citations from the document. The simplest, most common AI ops use case. No vector DB yet (just chunk + retrieve in memory). This is your first taste of "LLM over your own data" — the pattern half your future projects extend.</p><span class="badge dim">Python</span><span class="badge dim">Claude API</span><span class="badge dim">PyMuPDF</span><span class="badge go">Interview gold</span></div>
+    <div class="pcard l2"><div class="ph"><h4>Small Business Workflow Automation (n8n)</h4><span class="pid">P04 · Y2 (M13-18) · INTERMEDIATE</span></div><p>Build a complete n8n workflow for a small business problem: new inquiry → lead enrichment → categorisation → tagged in CRM → personalised follow-up email → status writeback to Sheets. Run it for a friend's business or a pro-bono client. Even one real user is worth more than ten dummy demos.</p><span class="badge dim">n8n</span><span class="badge dim">CRM API</span><span class="badge dim">Webhooks</span><span class="badge info">Find a real user</span></div>
+    <div class="pcard l2"><div class="ph"><h4>Multi-Source Research Aggregator</h4><span class="pid">P05 · Y2 (M16-20) · INTERMEDIATE</span></div><p>Pulls from Google News, Reddit, RSS feeds, or a few selected blogs on a topic of your choice (weekly competitor watch for any industry). Deduplicates, summarises, ranks by relevance, and ships a structured weekly digest. Demonstrates web scraping, LLM summarisation, and persistence at intermediate depth.</p><span class="badge dim">Python</span><span class="badge dim">BeautifulSoup / Firecrawl</span><span class="badge dim">LLM ranking</span></div>
+    <div class="pcard l2"><div class="ph"><h4>KPI Dashboard Builder</h4><span class="pid">P06 · Y2 (M20-24) · INTERMEDIATE</span></div><p>Raw CSV exports in → cleaned, transformed pandas DataFrames → Power BI dashboard out, or a Streamlit web app if you prefer. Built around a real-feel dataset (public NHS / Kaggle / city open data). This is the project that buys you the "data analyst" half of your dual-track resume.</p><span class="badge dim">pandas</span><span class="badge dim">Power BI / Streamlit</span><span class="badge dim">openpyxl</span></div>
+    <div class="pcard l3"><div class="ph"><h4>Knowledge-Base RAG System</h4><span class="pid">P07 · Y3 (M25-32) · ADVANCED</span></div><p>RAG over a real document corpus (open-source project docs, government policies, a public company's filings — your pick). Embeddings, vector store (pgvector or Pinecone), retrieval evaluation, citations in answers. Your first serious retrieval system, and the centrepiece of Year 3 interview conversations.</p><span class="badge dim">LangChain / LlamaIndex</span><span class="badge dim">pgvector</span><span class="badge dim">Python</span><span class="badge go">Year-3 anchor</span></div>
+    <div class="pcard l3"><div class="ph"><h4>Multi-Step AI Agent</h4><span class="pid">P08 · Y3 (M30-36) · ADVANCED</span></div><p>An agent that takes a multi-step task (e.g. "research these 5 companies, summarise each, find decision-makers, draft outreach emails"), uses tools (web search, scraping, your own functions via function calling or MCP), and produces a structured output with logs of every step. Shows you can orchestrate, not just prompt.</p><span class="badge dim">LangGraph / CrewAI</span><span class="badge dim">MCP</span><span class="badge dim">Function calling</span><span class="badge go">Highly marketable</span></div>
+    <div class="pcard l4"><div class="ph"><h4>Voice-Note → CRM Logger</h4><span class="pid">P09 · Y3-4 · STRETCH</span></div><p>Audio note in (Whisper) → entity extraction (people, dates, action items) → CRM/sheet row. Tiny, delightful, and a perfect freelance product for trades and clinics in DE/AU. Stretch only — build if a freelance client actually needs it.</p><span class="badge dim">Whisper</span><span class="badge dim">LLM extraction</span><span class="badge dim">API</span></div>
+    <div class="pcard l4"><div class="ph"><h4>RAG Evaluation Harness</h4><span class="pid">P10 · Y4 · STRETCH</span></div><p>Automated answer-quality scoring (faithfulness, relevance, retrieval hit-rate) for P07. "I measure AI quality" is the rarest line on this whole page. Stretch only — build once P07 is mature and at least one external user has tested it.</p><span class="badge dim">RAGAS-style evals</span><span class="badge dim">Python</span><span class="badge go">Rare signal</span></div>
+    <div class="pcard l4"><div class="ph"><h4>Automation Monitoring Dashboard</h4><span class="pid">P11 · Y4 · STRETCH</span></div><p>Watches your own running n8n / agent workflows: failures, latency, token spend, weekly cost reports. Production-grade thinking, leadership maturity. Stretch only — relevant if you are running 3+ automations for clients in Year 4.</p><span class="badge dim">Python</span><span class="badge dim">Streamlit / Grafana</span><span class="badge dim">n8n API</span></div>
+    <div class="pcard l4"><div class="ph"><h4>SME AI-Readiness Audit Toolkit</h4><span class="pid">P12 · Y4-5 · STRETCH</span></div><p>An assessment framework + scoring spreadsheet + auto-generated PDF report for small businesses adopting AI ops. Your consulting calling card in either market. Stretch only — meaningful only after Year 3-4 has produced 2-3 real client engagements you can draw patterns from.</p><span class="badge dim">Framework</span><span class="badge dim">Doc generation</span></div>
+  </div>
+  <div class="callout info"><b>Publishing rule:</b> everything ships anonymised and on dummy or public data, never on a client's or employer's data or credentials. The pattern is yours; the production data is not. Say exactly that in each README; it reads as professional judgement, because it is.</div>
+  <div class="callout warn"><b>The honest stretch-goal reality:</b> P09-P12 require client demand to be worth building. If by end of Year 3 you have not delivered at least one paid foreign engagement (₹15-40K), stop at the 8 core. Eight strong projects + B1 German + a foreign reference > twelve scattered projects + no reference. The portfolio gate for the Chancenkarte is "good enough to interview in English-first companies," not "more is more."</div>
+</section>
+
+<!-- ================= RESOURCES ================= -->
+<section id="resources">
+  <p class="eyebrow">Year-by-year · free first, paid only when it buys a certificate</p>
+  <h2>Learning resources, 2026-fresh</h2>
+  <p class="sub">Resources are now organised by the year you use them. Each block shows what to study that year, the daily habit that makes it stick, and direct links to every study material. Free-first philosophy: audit before paying, pay only for credentials that move visa points or interviews. If a link ever rots, search the name; names persist.</p>
+
+  <!-- YEAR SWITCHER -->
+  <style>
+    .yr-tabs{display:flex;gap:6px;flex-wrap:wrap;margin:22px 0 0}
+    .yr-tab{font-family:var(--mono);font-size:12px;font-weight:600;letter-spacing:.08em;padding:7px 16px;border-radius:999px;border:1.5px solid var(--line2);background:var(--bg2);color:var(--ink2);cursor:pointer;transition:all .18s}
+    .yr-tab:hover{background:var(--bg3);color:var(--ink)}
+    .yr-tab.active{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+    .yr-tab.y1.active{background:var(--go);border-color:var(--go);color:#fff}
+    .yr-tab.y2.active{background:var(--info);border-color:var(--info);color:#fff}
+    .yr-tab.y3.active{background:var(--au-strong);border-color:var(--au-strong);color:#fff}
+    .yr-tab.y4.active{background:var(--de-strong);border-color:var(--de-strong);color:#fff}
+    .yr-tab.y5.active{background:#6B4EAA;border-color:#6B4EAA;color:#fff}
+    .yr-pane{display:none}
+    .yr-pane.active{display:block;animation:fade .22s ease}
+    .daily-block{background:var(--bg2);border:1px solid var(--line);border-radius:var(--r2);padding:18px 20px;margin:18px 0}
+    .daily-block h4{font-family:var(--disp);font-size:15px;font-weight:700;margin-bottom:12px}
+    .daily-row{display:grid;grid-template-columns:90px 1fr;gap:10px 14px;align-items:start;padding:8px 0;border-bottom:1px dashed var(--line)}
+    .daily-row:last-child{border-bottom:none}
+    .daily-time{font-family:var(--mono);font-size:11.5px;color:var(--ink3);padding-top:3px}
+    .daily-act b{font-family:var(--disp);font-size:13.5px;display:block;margin-bottom:2px}
+    .daily-act p{font-size:12.8px;color:var(--ink2);margin:0}
+    .daily-act .links{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}
+    .yr-label{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;padding:3px 10px;border-radius:999px;display:inline-block;margin-bottom:14px}
+    .yr-label.y1{background:var(--go-bg);color:var(--go)}
+    .yr-label.y2{background:var(--info-bg);color:var(--info)}
+    .yr-label.y3{background:var(--au-bg);color:var(--au-strong)}
+    .yr-label.y4{background:var(--de-bg);color:var(--de-strong)}
+    .yr-label.y5{background:#EDE8F8;color:#6B4EAA}
+    @media(prefers-color-scheme:dark){
+      .yr-label.y5{background:#2A1F42;color:#A98FD8}
+    }
+    .focus-pill{display:inline-block;font-family:var(--mono);font-size:11px;padding:2px 9px;border-radius:999px;border:1px solid currentColor;margin:2px 4px 2px 0;opacity:.85}
+  </style>
+
+  <div class="yr-tabs">
+    <button class="yr-tab y1 active" onclick="showYear('y1',this)">Year 1 · 2026-27</button>
+    <button class="yr-tab y2" onclick="showYear('y2',this)">Year 2 · 2027-28</button>
+    <button class="yr-tab y3" onclick="showYear('y3',this)">Year 3 · 2028-29</button>
+    <button class="yr-tab y4" onclick="showYear('y4',this)">Year 4 · 2029-30</button>
+    <button class="yr-tab y5" onclick="showYear('y5',this)">Year 5 · 2030-31</button>
+  </div>
+
+  <!-- ======= YEAR 1 ======= -->
+  <div class="yr-pane active" id="res-y1">
+    <span class="yr-label y1">Year 1 · Jun 2026 – Jun 2027</span>
+    <p class="sub">Gate year. Months 1-3 are the Foundation Block: Python fundamentals, what an API mechanically is, Git basics, your first 10-line Claude API call. Months 4-12 add English exam prep as the primary spend, then SQL and n8n alongside the first three portfolio projects. Exit: IELTS 7+ banked, 3 public repos live, can call an API without a tutorial open and without an LLM writing the core logic.</p>
+
+    <div class="callout go"><b>Year 1 focus areas: </b>
+      <span class="focus-pill" style="color:var(--go);border-color:var(--go)">Python fundamentals (CS50P)</span>
+      <span class="focus-pill" style="color:var(--go);border-color:var(--go)">What an API is + Claude API basics</span>
+      <span class="focus-pill" style="color:var(--go);border-color:var(--go)">Git &amp; GitHub</span>
+      <span class="focus-pill" style="color:var(--go);border-color:var(--go)">English (IELTS/PTE)</span>
+      <span class="focus-pill" style="color:var(--go);border-color:var(--go)">SQL fundamentals</span>
+      <span class="focus-pill" style="color:var(--go);border-color:var(--go)">n8n core</span>
+      <span class="focus-pill" style="color:var(--go);border-color:var(--go)">Google Data Analytics cert</span>
+    </div>
+
+    <div class="daily-block">
+      <h4>📅 Daily study routine · Year 1 (~1.5 hrs/day)</h4>
+      <div class="daily-row">
+        <span class="daily-time">06:00–06:45</span>
+        <div class="daily-act">
+          <b>English exam prep (Months 1–5)</b>
+          <p>IELTS Liz for task walkthroughs Mon–Fri. Every 2nd Saturday: a full timed BC/IDP mock.</p>
+          <div class="links">
+            <a class="rl" href="https://www.youtube.com/@ieltsliz" target="_blank" rel="noopener">IELTS Liz · YouTube</a>
+            <a class="rl" href="https://ieltsliz.com" target="_blank" rel="noopener">ieltsliz.com (free lessons)</a>
+            <a class="rl" href="https://www.youtube.com/@IELTSadvantage" target="_blank" rel="noopener">IELTS Advantage · YouTube</a>
+            <a class="rl" href="https://takeielts.britishcouncil.org/take-ielts/prepare/free-ielts-practice-tests" target="_blank" rel="noopener">BC free mocks</a>
+            <a class="rl" href="https://ielts.idp.com/india" target="_blank" rel="noopener">IDP India · book exam</a>
+            <a class="rl" href="https://www.amazon.in/s?k=cambridge+ielts+academic" target="_blank" rel="noopener">Cambridge books 17-19</a>
+            <a class="rl" href="https://www.pearsonpte.com" target="_blank" rel="noopener">PTE Academic (alternative)</a>
+          </div>
+        </div>
+      </div>
+      <div class="daily-row">
+        <span class="daily-time">21:00–21:40</span>
+        <div class="daily-act">
+          <b>Months 1–3 · Foundation Block (Python + Git + API basics)</b>
+          <p>Weeks 1–6: CS50P lectures + problem sets. Weeks 7–9: Learn Git Branching + GitHub Skills + Real Python's requests/API tutorial. Weeks 10–12: write your first 10-line Claude API script from scratch, then a script that reads a CSV, calls Claude, writes a filtered CSV out. No portfolio projects yet. No LLM writing the code for you; LLMs allowed only to explain concepts back.</p>
+          <div class="links">
+            <a class="rl" href="https://cs50.harvard.edu/python/" target="_blank" rel="noopener">CS50P · Harvard (free)</a>
+            <a class="rl" href="https://www.youtube.com/@coreyms" target="_blank" rel="noopener">Corey Schafer · YouTube</a>
+            <a class="rl" href="https://learngitbranching.js.org" target="_blank" rel="noopener">Learn Git Branching</a>
+            <a class="rl" href="https://skills.github.com" target="_blank" rel="noopener">GitHub Skills</a>
+            <a class="rl" href="https://realpython.com/api-integration-in-python/" target="_blank" rel="noopener">Real Python · APIs with requests</a>
+            <a class="rl" href="https://docs.claude.com/en/docs/get-started" target="_blank" rel="noopener">Claude API · quickstart</a>
+            <a class="rl" href="https://github.com/anthropics/anthropic-sdk-python" target="_blank" rel="noopener">anthropic-sdk-python</a>
+          </div>
+        </div>
+      </div>
+      <div class="daily-row">
+        <span class="daily-time">21:00–21:40</span>
+        <div class="daily-act">
+          <b>Months 4–12 · SQL → Python deepening → n8n (rotate weekly)</b>
+          <p>Foundation Block now complete. Weeks 13–16: SQLBolt + Mode SQL. Weeks 17–28: Automate the Boring Stuff chapters, pandas via Kaggle, deeper Claude API patterns. Weeks 29–52: n8n core nodes + Nate Herk builds, alongside the first portfolio projects.</p>
+          <div class="links">
+            <a class="rl" href="https://sqlbolt.com" target="_blank" rel="noopener">SQLBolt (free, interactive)</a>
+            <a class="rl" href="https://mode.com/sql-tutorial" target="_blank" rel="noopener">Mode SQL tutorial</a>
+            <a class="rl" href="https://www.kaggle.com/learn" target="_blank" rel="noopener">Kaggle Learn (Python + SQL)</a>
+            <a class="rl" href="https://automatetheboringstuff.com" target="_blank" rel="noopener">Automate the Boring Stuff (free)</a>
+            <a class="rl" href="https://docs.n8n.io" target="_blank" rel="noopener">n8n official docs</a>
+            <a class="rl" href="https://www.youtube.com/@nateherk" target="_blank" rel="noopener">Nate Herk · n8n builds</a>
+            <a class="rl" href="https://www.youtube.com/@leonvanzyl" target="_blank" rel="noopener">Leon van Zyl · n8n</a>
+          </div>
+        </div>
+      </div>
+      <div class="daily-row">
+        <span class="daily-time">Weekend · Sat</span>
+        <div class="daily-act">
+          <b>Google Data Analytics cert progress (from Month 4)</b>
+          <p>One module per weekend, starting month 4 once the Foundation Block is clear. Audit free; apply for financial aid to get the cert free (high approval for Indian applicants). Months 1–3 Saturdays go to extra CS50P problem sets instead.</p>
+          <div class="links">
+            <a class="rl" href="https://www.coursera.org/professional-certificates/google-data-analytics" target="_blank" rel="noopener">Google Data Analytics · Coursera</a>
+            <a class="rl" href="https://www.youtube.com/@AlexTheAnalyst" target="_blank" rel="noopener">Alex the Analyst · YouTube</a>
+            <a class="rl" href="https://www.youtube.com/@LukeBarousse" target="_blank" rel="noopener">Luke Barousse · YouTube</a>
+          </div>
+        </div>
+      </div>
+      <div class="daily-row">
+        <span class="daily-time">Weekend · Sun</span>
+        <div class="daily-act">
+          <b>Months 1–3: throwaway scripts only. Months 4+: portfolio project build (start P03, then P01, P02)</b>
+          <p>Months 1-6: 2 hrs writing small throwaway scripts — read a CSV, call Claude, write a CSV, hit a public API, write to SQLite. No portfolio commits yet. Months 7 onwards: 2 hrs on a real project, starting with P01 (CSV-to-Sheet Automation Engine) because it builds directly on Foundation Block scripts. Commit to GitHub. Write one README paragraph. Rule: never paste code you can't explain back, line by line.</p>
+          <div class="links">
+            <a class="rl" href="https://github.com" target="_blank" rel="noopener">GitHub (create account + repo)</a>
+            <a class="rl" href="https://docs.github.com/en/get-started/quickstart" target="_blank" rel="noopener">GitHub Quickstart docs</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <h3>Year 1 · all study materials</h3>
+    <div class="grid2">
+      <div class="res"><h4>IELTS Liz + IELTS Advantage (YouTube)</h4><p>Former-examiner walkthroughs of Writing Task 1/2, Reading, Listening, Speaking. Core free curriculum months 1-4.</p><div class="meta"><span>COST Free</span><span>TIME 3-4 mo</span><span>DIFF Medium</span><span>VALUE Essential</span></div><div class="links"><a class="rl" href="https://www.youtube.com/@ieltsliz" target="_blank" rel="noopener">IELTS Liz · YouTube</a><a class="rl" href="https://ieltsliz.com" target="_blank" rel="noopener">ieltsliz.com</a><a class="rl" href="https://www.youtube.com/@IELTSadvantage" target="_blank" rel="noopener">IELTS Advantage · YouTube</a></div></div>
+      <div class="res"><h4>British Council / IDP mocks + Cambridge IELTS 17-19</h4><p>The only practice material that behaves like the real exam. One full timed mock every second Saturday.</p><div class="meta"><span>COST Free + ₹900-1,300/book</span><span>TIME ongoing</span><span>VALUE Essential</span></div><div class="links"><a class="rl" href="https://takeielts.britishcouncil.org/take-ielts/prepare/free-ielts-practice-tests" target="_blank" rel="noopener">BC free mocks</a><a class="rl" href="https://ielts.idp.com/india" target="_blank" rel="noopener">IDP India · book</a><a class="rl" href="https://www.amazon.in/s?k=cambridge+ielts+academic" target="_blank" rel="noopener">Cambridge books</a></div></div>
+      <div class="res"><h4>IELTS Academic exam (₹18-18.5K)</h4><p>Target 7.0+ each band. One Skill Retake (~₹12-13K) available if you miss one band. Book via IDP or BC.</p><div class="meta"><span>COST ₹18-18.5K</span><span>RECOG AU + DE + global</span></div><div class="links"><a class="rl" href="https://ielts.org" target="_blank" rel="noopener">ielts.org</a><a class="rl" href="https://ielts.idp.com/india" target="_blank" rel="noopener">Book · IDP India</a></div></div>
+      <div class="res"><h4>PTE Academic (alternative, ≈ ₹18K)</h4><p>Computer-scored; Superior band (79+ each) = +20 AU points. Sit free mocks on both IELTS + PTE then commit to one.</p><div class="meta"><span>COST ≈ ₹18K</span><span>VALUE +20 pts if Superior</span><span>RECOG AU yes · DE: IELTS safer</span></div><div class="links"><a class="rl" href="https://www.pearsonpte.com" target="_blank" rel="noopener">pearsonpte.com</a><a class="rl" href="https://www.pearsonpte.com/pte-academic/preparation/practice-tests" target="_blank" rel="noopener">Free PTE mocks</a></div></div>
+      <div class="res"><h4>SQLBolt + Mode SQL tutorial</h4><p>Interactive SQL from zero. SQLBolt for syntax, Mode for real analyst-style queries. Finish both before touching pandas.</p><div class="meta"><span>COST Free</span><span>TIME 3-4 wks</span><span>DIFF Easy</span><span>VALUE Essential for all AU/DE roles</span></div><div class="links"><a class="rl" href="https://sqlbolt.com" target="_blank" rel="noopener">SQLBolt</a><a class="rl" href="https://mode.com/sql-tutorial" target="_blank" rel="noopener">Mode SQL</a></div></div>
+      <div class="res"><h4>CS50P · Harvard's Introduction to Programming with Python</h4><p>The gold-standard genuinely-from-zero Python course in 2026. Free on edX or YouTube. Lectures + problem sets. This is your Foundation Block backbone for months 1-3; nothing else in this list assumes less prior knowledge.</p><div class="meta"><span>COST Free</span><span>TIME 10-12 wks</span><span>DIFF Beginner</span><span>VALUE Essential · starts here</span></div><div class="links"><a class="rl" href="https://cs50.harvard.edu/python/" target="_blank" rel="noopener">CS50P · course page</a><a class="rl" href="https://www.youtube.com/playlist?list=PLhQjrBD2T383Vx9-4vJYFsJbvZ_D17Qzh" target="_blank" rel="noopener">CS50P · YouTube lectures</a></div></div>
+      <div class="res"><h4>Claude API · quickstart + Python SDK</h4><p>Required for the Foundation Block exit test: you write a 10-line script that calls the Claude API with your own key and parses the JSON response. Read the quickstart, install the SDK, write the script. 30 minutes once you're past CS50P week 4.</p><div class="meta"><span>COST Free (API credits ₹500-1K/mo)</span><span>TIME 1-2 hrs reading</span><span>VALUE Essential · month 3 gate</span></div><div class="links"><a class="rl" href="https://docs.claude.com/en/docs/get-started" target="_blank" rel="noopener">Claude API · quickstart</a><a class="rl" href="https://github.com/anthropics/anthropic-sdk-python" target="_blank" rel="noopener">anthropic-sdk-python · GitHub</a><a class="rl" href="https://docs.claude.com/en/api/overview" target="_blank" rel="noopener">API overview</a></div></div>
+      <div class="res"><h4>Real Python · APIs with the requests library</h4><p>Bridges the gap between "I know Python syntax" and "I can call any API in Python." Covers HTTP methods, status codes, headers, JSON parsing, auth. The missing chapter between Automate the Boring Stuff and your first portfolio project.</p><div class="meta"><span>COST Free</span><span>TIME 1 wk</span><span>VALUE Essential · Foundation Block</span></div><div class="links"><a class="rl" href="https://realpython.com/api-integration-in-python/" target="_blank" rel="noopener">Real Python · API integration</a><a class="rl" href="https://realpython.com/python-requests/" target="_blank" rel="noopener">Real Python · requests library</a><a class="rl" href="https://requests.readthedocs.io" target="_blank" rel="noopener">requests · official docs</a></div></div>
+      <div class="res"><h4>Automate the Boring Stuff + Corey Schafer</h4><p>The ops-person Python path: files, Sheets, requests, scheduling. Schafer for fundamentals done properly. Slot in from month 4 onwards, after CS50P; the two are complementary, not redundant.</p><div class="meta"><span>COST Free</span><span>TIME 3-5 mo</span><span>VALUE Essential</span></div><div class="links"><a class="rl" href="https://automatetheboringstuff.com" target="_blank" rel="noopener">Free book (online)</a><a class="rl" href="https://www.youtube.com/@coreyms" target="_blank" rel="noopener">Corey Schafer · YouTube</a></div></div>
+      <div class="res"><h4>n8n docs + Nate Herk + Leon van Zyl</h4><p>Official docs are genuinely good. These channels cover real agentic n8n builds (2025-26 era), not toy demos.</p><div class="meta"><span>COST Free + VPS ₹400-600/mo Y2</span><span>VALUE High in AU/DE SMEs</span></div><div class="links"><a class="rl" href="https://docs.n8n.io" target="_blank" rel="noopener">n8n official docs</a><a class="rl" href="https://www.youtube.com/@nateherk" target="_blank" rel="noopener">Nate Herk</a><a class="rl" href="https://www.youtube.com/@leonvanzyl" target="_blank" rel="noopener">Leon van Zyl</a><a class="rl" href="https://docs.n8n.io/courses/level-one" target="_blank" rel="noopener">Level One course (free)</a></div></div>
+      <div class="res"><h4>Google Data Analytics (Coursera) · Year 1 cert</h4><p>SQL, spreadsheets, cleaning, Tableau, capstone. Audit free; apply for financial aid for the cert badge.</p><div class="meta"><span>COST Free–₹8K total</span><span>TIME 4-6 mo</span><span>RECOG Global, HR-known</span></div><div class="links"><a class="rl" href="https://www.coursera.org/professional-certificates/google-data-analytics" target="_blank" rel="noopener">Coursera · course page</a><a class="rl" href="https://www.youtube.com/@AlexTheAnalyst" target="_blank" rel="noopener">Alex the Analyst</a><a class="rl" href="https://www.youtube.com/@LukeBarousse" target="_blank" rel="noopener">Luke Barousse</a></div></div>
+      <div class="res"><h4>Google AI Essentials · quick win cert</h4><p>2-3 week cert. Free or ~₹3K. Gets "AI credential" on LinkedIn in Year 1 while IELTS prep runs in parallel.</p><div class="meta"><span>COST Free–₹3K</span><span>TIME 2-3 wks</span><span>VALUE Medium · fast signal</span></div><div class="links"><a class="rl" href="https://www.coursera.org/learn/google-ai-essentials" target="_blank" rel="noopener">Google AI Essentials · Coursera</a></div></div>
+      <div class="res"><h4>Kaggle Learn (Python + SQL + pandas)</h4><p>Hands-on micro-courses with instant feedback. Use Kaggle datasets as raw material for portfolio README numbers.</p><div class="meta"><span>COST Free</span><span>TIME 1-3 mo</span></div><div class="links"><a class="rl" href="https://www.kaggle.com/learn" target="_blank" rel="noopener">Kaggle Learn</a><a class="rl" href="https://www.kaggle.com/learn/python" target="_blank" rel="noopener">Kaggle Python course</a><a class="rl" href="https://www.kaggle.com/learn/pandas" target="_blank" rel="noopener">Kaggle pandas</a></div></div>
+      <div class="res"><h4>Excel, made visibly expert</h4><p>You live in Excel at work; make it legible. ExcelJet for functions and shortcuts, Leila Gharani for real-workbook technique, Microsoft's own free training for gaps. Runs alongside the day job, not in study hours.</p><div class="meta"><span>COST Free</span><span>TIME 1-2 mo · ambient</span><span>VALUE High</span></div><div class="links"><a class="rl" href="https://exceljet.net" target="_blank" rel="noopener">ExcelJet</a><a class="rl" href="https://www.youtube.com/@LeilaGharani" target="_blank" rel="noopener">Leila Gharani · YouTube</a><a class="rl" href="https://support.microsoft.com/en-us/office/excel-video-training-9bc05390-e94c-46af-a5b3-d7c22f6990bb" target="_blank" rel="noopener">Microsoft Excel training</a></div></div>
+      <div class="res"><h4>Git &amp; GitHub, properly</h4><p>Branches, PRs, READMEs — your portfolio lives here, and sloppy Git hygiene silently discredits good projects. Learn Git Branching teaches the model in an afternoon; GitHub Skills covers PR flow; Pro Git is the free reference.</p><div class="meta"><span>COST Free</span><span>TIME 2-3 wks</span><span>VALUE Essential</span></div><div class="links"><a class="rl" href="https://learngitbranching.js.org" target="_blank" rel="noopener">Learn Git Branching</a><a class="rl" href="https://skills.github.com" target="_blank" rel="noopener">GitHub Skills</a><a class="rl" href="https://git-scm.com/book/en/v2" target="_blank" rel="noopener">Pro Git · free book</a></div></div>
+    </div>
+  </div>
+
+  <!-- ======= YEAR 2 ======= -->
+  <div class="yr-pane" id="res-y2">
+    <span class="yr-label y2">Year 2 · Jun 2027 – Jun 2028</span>
+    <p class="sub">Builder year. Python for real automation, REST APIs deeply, AWS Cloud Practitioner, Power BI, Hugging Face Agents cert. First paid freelance or external client delivery. Exit: one foreign/external client reference + AWS cert on LinkedIn.</p>
+
+    <div class="callout info"><b>Year 2 focus areas: </b>
+      <span class="focus-pill" style="color:var(--info);border-color:var(--info)">Python automation (requests, pandas)</span>
+      <span class="focus-pill" style="color:var(--info);border-color:var(--info)">REST APIs + webhooks</span>
+      <span class="focus-pill" style="color:var(--info);border-color:var(--info)">AWS Cloud Practitioner</span>
+      <span class="focus-pill" style="color:var(--info);border-color:var(--info)">Power BI</span>
+      <span class="focus-pill" style="color:var(--info);border-color:var(--info)">HuggingFace Agents cert</span>
+      <span class="focus-pill" style="color:var(--info);border-color:var(--info)">Make + Zapier (1-2 weekends)</span>
+    </div>
+
+    <div class="daily-block">
+      <h4>📅 Daily study routine · Year 2 (~1.5 hrs/day)</h4>
+      <div class="daily-row">
+        <span class="daily-time">06:00–06:45</span>
+        <div class="daily-act">
+          <b>Python automation depth (Months 13–18)</b>
+          <p>100 Days of Code if you need structure — buy only on Udemy sale (₹449-699). Otherwise Angela Yu's free YouTube previews + Corey Schafer advanced.</p>
+          <div class="links">
+            <a class="rl" href="https://www.udemy.com/course/100-days-of-code/" target="_blank" rel="noopener">100 Days of Code · Udemy</a>
+            <a class="rl" href="https://www.youtube.com/@coreyms" target="_blank" rel="noopener">Corey Schafer (advanced)</a>
+            <a class="rl" href="https://realpython.com" target="_blank" rel="noopener">Real Python (free articles)</a>
+          </div>
+        </div>
+      </div>
+      <div class="daily-row">
+        <span class="daily-time">06:00–06:45</span>
+        <div class="daily-act">
+          <b>APIs + AWS prep (Months 19–24)</b>
+          <p>Postman Learning Centre for auth/webhooks, then pivot to AWS Cloud Practitioner via Andrew Brown's free course on freeCodeCamp.</p>
+          <div class="links">
+            <a class="rl" href="https://learning.postman.com" target="_blank" rel="noopener">Postman Learning Centre</a>
+            <a class="rl" href="https://www.freecodecamp.org/learn/back-end-development-and-apis/" target="_blank" rel="noopener">freeCodeCamp APIs</a>
+            <a class="rl" href="https://www.youtube.com/watch?v=NhDYbskXRgc" target="_blank" rel="noopener">AWS CCP free course · fCC</a>
+            <a class="rl" href="https://aws.amazon.com/certification/certified-cloud-practitioner/" target="_blank" rel="noopener">AWS CCP exam page</a>
+          </div>
+        </div>
+      </div>
+      <div class="daily-row">
+        <span class="daily-time">21:00–21:40</span>
+        <div class="daily-act">
+          <b>Power BI + Hugging Face Agents (evening rotation)</b>
+          <p>Microsoft Learn Power BI path in even weeks; HuggingFace Agents Course in odd weeks. Get both done by Month 22.</p>
+          <div class="links">
+            <a class="rl" href="https://learn.microsoft.com/en-us/training/powerplatform/power-bi" target="_blank" rel="noopener">Power BI path · Microsoft Learn</a>
+            <a class="rl" href="https://learn.microsoft.com/en-us/credentials/certifications/power-bi-data-analyst-associate/" target="_blank" rel="noopener">PL-300 exam (optional)</a>
+            <a class="rl" href="https://huggingface.co/learn/agents-course" target="_blank" rel="noopener">HuggingFace Agents course (free cert)</a>
+          </div>
+        </div>
+      </div>
+      <div class="daily-row">
+        <span class="daily-time">Weekend · Sat</span>
+        <div class="daily-act">
+          <b>DeepLearning.AI short courses (one per fortnight)</b>
+          <p>One 1-3hr focused course per fortnight. RAG, tool use, LangChain basics. Implement each in a project the same weekend.</p>
+          <div class="links">
+            <a class="rl" href="https://www.deeplearning.ai/short-courses/" target="_blank" rel="noopener">DeepLearning.AI short courses</a>
+            <a class="rl" href="https://www.anthropic.com/learn" target="_blank" rel="noopener">Anthropic Academy (free badges)</a>
+          </div>
+        </div>
+      </div>
+      <div class="daily-row">
+        <span class="daily-time">Weekend · Sun</span>
+        <div class="daily-act">
+          <b>Projects P04–P08 + freelance outreach</b>
+          <p>2 hrs building. By end of Year 2, target your first external/paid client reference. LinkedIn 2 posts/week starting Month 18.</p>
+          <div class="links">
+            <a class="rl" href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="rl" href="https://www.upwork.com" target="_blank" rel="noopener">Upwork (first freelance)</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <h3>Year 2 · all study materials</h3>
+    <div class="grid2">
+      <div class="res"><h4>100 Days of Code (Udemy, Angela Yu)</h4><p>Buy on sale (₹449-699, every 2-3 weeks). Only if you need external structure — the free path works too.</p><div class="meta"><span>COST ₹449-699 on sale</span><span>TIME 4-6 mo</span><span>VALUE High if you finish</span></div><div class="links"><a class="rl" href="https://www.udemy.com/course/100-days-of-code/" target="_blank" rel="noopener">Udemy · course page</a></div></div>
+      <div class="res"><h4>Postman Learning Centre + freeCodeCamp APIs</h4><p>Auth, pagination, webhooks, error handling. The skill that makes every other tool composable.</p><div class="meta"><span>COST Free</span><span>TIME 1-2 mo</span><span>VALUE Essential</span></div><div class="links"><a class="rl" href="https://learning.postman.com" target="_blank" rel="noopener">Postman Learning</a><a class="rl" href="https://www.freecodecamp.org/learn/back-end-development-and-apis/" target="_blank" rel="noopener">freeCodeCamp APIs</a></div></div>
+      <div class="res"><h4>AWS Cloud Practitioner (CLF-C02) · US$100</h4><p>Free prep: Andrew Brown's full course on freeCodeCamp YouTube (~14hrs). Exam ~₹8.5K. Recognised by both AU and DE employers.</p><div class="meta"><span>COST US$100 (~₹8.5K)</span><span>TIME 6-10 wks</span><span>RECOG Global</span></div><div class="links"><a class="rl" href="https://aws.amazon.com/certification/certified-cloud-practitioner/" target="_blank" rel="noopener">AWS CCP exam page</a><a class="rl" href="https://www.youtube.com/watch?v=NhDYbskXRgc" target="_blank" rel="noopener">Free full course · fCC YouTube</a><a class="rl" href="https://skillbuilder.aws/exam-prep/cloud-practitioner" target="_blank" rel="noopener">Skill Builder · official AWS prep</a></div></div>
+      <div class="res"><h4>Hugging Face Agents Course (free cert)</h4><p>Free certified course on agent fundamentals, frameworks and evaluation. One of the best free AI credentials of 2025-26. Target Month 22.</p><div class="meta"><span>COST Free</span><span>TIME 4-6 wks</span><span>VALUE High · 2026 signal</span></div><div class="links"><a class="rl" href="https://huggingface.co/learn/agents-course" target="_blank" rel="noopener">Course page</a><a class="rl" href="https://huggingface.co" target="_blank" rel="noopener">HuggingFace.co</a></div></div>
+      <div class="res"><h4>Microsoft Learn Power BI path</h4><p>Official free path from zero to data-model + DAX basics. PL-300 (~₹10K) is optional polish, valued in DE's Microsoft-heavy market.</p><div class="meta"><span>COST Free; exam ~₹10K</span><span>TIME 2-3 mo</span><span>RECOG Global</span></div><div class="links"><a class="rl" href="https://learn.microsoft.com/en-us/training/powerplatform/power-bi" target="_blank" rel="noopener">Power BI learning path</a><a class="rl" href="https://learn.microsoft.com/en-us/credentials/certifications/power-bi-data-analyst-associate/" target="_blank" rel="noopener">PL-300 cert</a></div></div>
+      <div class="res"><h4>Anthropic Academy (free badges)</h4><p>You already build with Claude at work. Formalise it: API, tool use, MCP courses. You'll pass these fast.</p><div class="meta"><span>COST Free</span><span>TIME 2-6 wks</span><span>VALUE High · strong 2026 signal</span></div><div class="links"><a class="rl" href="https://www.anthropic.com/learn" target="_blank" rel="noopener">anthropic.com/learn</a></div></div>
+      <div class="res"><h4>DeepLearning.AI short courses</h4><p>One per fortnight. RAG, agents, LangGraph, evaluation. Implement each in a project the same week.</p><div class="meta"><span>COST Free</span><span>TIME ongoing</span><span>VALUE High</span></div><div class="links"><a class="rl" href="https://www.deeplearning.ai/short-courses/" target="_blank" rel="noopener">DeepLearning.AI</a><a class="rl" href="https://academy.langchain.com" target="_blank" rel="noopener">LangChain Academy</a></div></div>
+      <div class="res"><h4>Make + Zapier (1-2 weekends each)</h4><p>Same mental model as n8n, different skin. Learn enough to translate; clients and employers vary in platform.</p><div class="meta"><span>COST Free tiers</span><span>TIME 1-2 weekends each</span><span>VALUE T3 · breadth signal</span></div><div class="links"><a class="rl" href="https://www.make.com/en/help/getting-started" target="_blank" rel="noopener">Make · getting started</a><a class="rl" href="https://zapier.com/learn" target="_blank" rel="noopener">Zapier Learn</a><a class="rl" href="https://academy.make.com" target="_blank" rel="noopener">Make Academy (free courses)</a></div></div>
+    </div>
+  </div>
+
+  <!-- ======= YEAR 3 ======= -->
+  <div class="yr-pane" id="res-y3">
+    <span class="yr-label y3">Year 3 · Jun 2028 – Jun 2029</span>
+    <p class="sub">Agent year. LangGraph/CrewAI, RAG, MCP servers, Docker. NAATI CCL Hindi for +5 visa points. Skills assessment paid. Exit: can whiteboard a multi-agent system and defend its failure modes.</p>
+
+    <div class="callout au"><b>Year 3 focus areas: </b>
+      <span class="focus-pill" style="color:var(--au-strong);border-color:var(--au-strong)">LangGraph / CrewAI</span>
+      <span class="focus-pill" style="color:var(--au-strong);border-color:var(--au-strong)">RAG (embeddings, vector DBs)</span>
+      <span class="focus-pill" style="color:var(--au-strong);border-color:var(--au-strong)">MCP servers</span>
+      <span class="focus-pill" style="color:var(--au-strong);border-color:var(--au-strong)">Docker basics</span>
+      <span class="focus-pill" style="color:var(--au-strong);border-color:var(--au-strong)">NAATI CCL Hindi (+5 pts)</span>
+      <span class="focus-pill" style="color:var(--au-strong);border-color:var(--au-strong)">Skills assessment filed</span>
+    </div>
+
+    <div class="daily-block">
+      <h4>📅 Daily study routine · Year 3 (~1.5 hrs/day)</h4>
+      <div class="daily-row">
+        <span class="daily-time">06:00–06:45</span>
+        <div class="daily-act">
+          <b>LangGraph / CrewAI agent patterns</b>
+          <p>LangChain Academy for LangGraph (free, structured). Sam Witteveen + James Briggs on YouTube for current RAG + agent builds.</p>
+          <div class="links">
+            <a class="rl" href="https://academy.langchain.com" target="_blank" rel="noopener">LangChain Academy (LangGraph)</a>
+            <a class="rl" href="https://www.youtube.com/@samwitteveenai" target="_blank" rel="noopener">Sam Witteveen · agents + RAG</a>
+            <a class="rl" href="https://www.youtube.com/@jamesbriggs" target="_blank" rel="noopener">James Briggs · RAG deep dives</a>
+          </div>
+        </div>
+      </div>
+      <div class="daily-row">
+        <span class="daily-time">21:00–21:40</span>
+        <div class="daily-act">
+          <b>RAG, vector DBs + Docker basics</b>
+          <p>Pinecone Learning Centre for retrieval design. Docker for the day you self-host n8n or deploy an agent. Two focused weeks, learned just-in-time.</p>
+          <div class="links">
+            <a class="rl" href="https://www.pinecone.io/learn/" target="_blank" rel="noopener">Pinecone Learning Centre</a>
+            <a class="rl" href="https://docs.docker.com/get-started/" target="_blank" rel="noopener">Docker · get started</a>
+            <a class="rl" href="https://www.youtube.com/watch?v=pg19Z8LL06w" target="_blank" rel="noopener">Docker in 1hr · fCC YouTube</a>
+          </div>
+        </div>
+      </div>
+      <div class="daily-row">
+        <span class="daily-time">Weekend · Sat</span>
+        <div class="daily-act">
+          <b>NAATI CCL Hindi prep (Month 28-32)</b>
+          <p>~4-8 weeks prep. Sit online from India. Result valid 3 years. Worth +5 points — the easiest points boost in the whole plan at ≈₹12-13K.</p>
+          <div class="links">
+            <a class="rl" href="https://www.naati.com.au/migration-assessments/ccl/" target="_blank" rel="noopener">NAATI CCL · official info</a>
+            <a class="rl" href="https://www.youtube.com/results?search_query=naati+ccl+hindi+preparation" target="_blank" rel="noopener">NAATI CCL Hindi prep · YouTube</a>
+          </div>
+        </div>
+      </div>
+      <div class="daily-row">
+        <span class="daily-time">Weekend · Sun</span>
+        <div class="daily-act">
+          <b>Projects P09–P14 + skills assessment prep</b>
+          <p>P09 (RAG system) is the Year 3 centrepiece. Concurrently: compile evidence portfolio for VETASSESS skills assessment (file this year ~₹70-80K).</p>
+          <div class="links">
+            <a class="rl" href="https://www.vetassess.com.au" target="_blank" rel="noopener">VETASSESS · skills assessment</a>
+            <a class="rl" href="https://www.acs.org.au/msa/skills-assessment.html" target="_blank" rel="noopener">ACS · ICT skills assessment</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <h3>Year 3 · all study materials</h3>
+    <div class="grid2">
+      <div class="res"><h4>LangChain Academy (LangGraph free course)</h4><p>Structured free course on LangGraph — the most production-ready multi-agent framework as of 2026. Take this before CrewAI.</p><div class="meta"><span>COST Free</span><span>TIME 3-5 wks</span><span>DIFF Medium-hard</span></div><div class="links"><a class="rl" href="https://academy.langchain.com" target="_blank" rel="noopener">LangChain Academy</a></div></div>
+      <div class="res"><h4>James Briggs + Sam Witteveen (YouTube)</h4><p>Deep, current RAG and agent engineering content. Pinecone's free tier is enough for P09/P17.</p><div class="meta"><span>COST Free</span><span>DIFF Medium-hard</span><span>VALUE High</span></div><div class="links"><a class="rl" href="https://www.youtube.com/@jamesbriggs" target="_blank" rel="noopener">James Briggs</a><a class="rl" href="https://www.youtube.com/@samwitteveenai" target="_blank" rel="noopener">Sam Witteveen</a><a class="rl" href="https://www.pinecone.io/learn/" target="_blank" rel="noopener">Pinecone Learn</a></div></div>
+      <div class="res"><h4>DeepLearning.AI: RAG + Agents courses</h4><p>Specific courses: "Building and Evaluating Advanced RAG", "AI Agents in LangGraph", "Building Agentic RAG with LlamaIndex".</p><div class="meta"><span>COST Free</span><span>TIME 1-3 hrs each</span><span>VALUE High</span></div><div class="links"><a class="rl" href="https://www.deeplearning.ai/short-courses/building-evaluating-advanced-rag/" target="_blank" rel="noopener">Advanced RAG course</a><a class="rl" href="https://www.deeplearning.ai/short-courses/ai-agents-in-langgraph/" target="_blank" rel="noopener">AI Agents in LangGraph</a><a class="rl" href="https://www.deeplearning.ai/short-courses/" target="_blank" rel="noopener">All short courses</a></div></div>
+      <div class="res"><h4>Agent plumbing docs · MCP + CrewAI</h4><p>What Year-3 interviews actually probe: tool protocols and orchestration. Pair the MCP docs with P10/P12 and the CrewAI docs with P15 — at this depth, official docs beat courses.</p><div class="meta"><span>COST Free</span><span>DIFF Medium-hard</span><span>VALUE High 2026-28 signal</span></div><div class="links"><a class="rl" href="https://modelcontextprotocol.io" target="_blank" rel="noopener">MCP docs</a><a class="rl" href="https://docs.crewai.com" target="_blank" rel="noopener">CrewAI docs</a></div></div>
+      <div class="res"><h4>NAATI CCL Hindi · +5 visa points</h4><p>Online exam, sit from India. ~4-8 weeks prep. ≈₹12-13K (AUD 220). Valid 3 years. The cheapest points boost in this plan.</p><div class="meta"><span>COST ~₹12-13K</span><span>TIME 4-8 wks prep</span><span>VALUE +5 AU visa points</span></div><div class="links"><a class="rl" href="https://www.naati.com.au/migration-assessments/ccl/" target="_blank" rel="noopener">NAATI CCL official</a></div></div>
+      <div class="res"><h4>VETASSESS skills assessment</h4><p>File this year. Occupation: 224712 Organisation &amp; Methods Analyst or 224711 Management Consultant. One paid MARA session before filing (₹10-25K).</p><div class="meta"><span>COST ~₹70-80K</span><span>TIME 3-6 mo processing</span><span>RECOG Required for AU 189/190/491</span></div><div class="links"><a class="rl" href="https://www.vetassess.com.au" target="_blank" rel="noopener">VETASSESS</a><a class="rl" href="https://www.mara.gov.au" target="_blank" rel="noopener">MARA agent register</a></div></div>
+      <div class="res"><h4>Docker + Linux CLI basics</h4><p>Two focused weeks, learned just-in-time when you first self-host n8n or deploy a RAG system. Docker docs + fCC YouTube is enough.</p><div class="meta"><span>COST Free</span><span>TIME 2 wks</span><span>VALUE Needed for self-hosting</span></div><div class="links"><a class="rl" href="https://docs.docker.com/get-started/" target="_blank" rel="noopener">Docker get started</a><a class="rl" href="https://www.youtube.com/watch?v=pg19Z8LL06w" target="_blank" rel="noopener">Docker in 1hr · fCC</a><a class="rl" href="https://linuxjourney.com" target="_blank" rel="noopener">Linux Journey (free)</a><a class="rl" href="https://ubuntu.com/tutorials/command-line-for-beginners" target="_blank" rel="noopener">Ubuntu CLI tutorial</a></div></div>
+    </div>
+  </div>
+
+  <!-- ======= YEAR 4 ======= -->
+  <div class="yr-pane" id="res-y4">
+    <span class="yr-label y4">Year 4 · Jun 2029 – Jun 2030</span>
+    <p class="sub">Transition year. Expert-level projects, EOI submitted in SkillSelect (190 + 491), visa corpus untouchable. Agile/Scrum vocabulary as polish. Exit: EOI live, visa lodged or invitation received.</p>
+
+    <div class="callout de"><b>Year 4 focus areas: </b>
+      <span class="focus-pill" style="color:var(--de-strong);border-color:var(--de-strong)">RAG evaluation harness</span>
+      <span class="focus-pill" style="color:var(--de-strong);border-color:var(--de-strong)">AI ops monitoring</span>
+      <span class="focus-pill" style="color:var(--de-strong);border-color:var(--de-strong)">SkillSelect EOI submitted</span>
+      <span class="focus-pill" style="color:var(--de-strong);border-color:var(--de-strong)">Agile / Scrum vocabulary</span>
+      <span class="focus-pill" style="color:var(--de-strong);border-color:var(--de-strong)">LinkedIn engine at peak</span>
+      <span class="focus-pill" style="color:var(--de-strong);border-color:var(--de-strong)">Senior AU/DE networking</span>
+    </div>
+
+    <div class="daily-block">
+      <h4>📅 Daily study routine · Year 4 (~1 hr/day — less learning, more building + networking)</h4>
+      <div class="daily-row">
+        <span class="daily-time">06:00–06:40</span>
+        <div class="daily-act">
+          <b>Production-grade project completion (P15–P18)</b>
+          <p>Finish the RAG Evaluation Harness (P17) and AI Ops Monitoring Dashboard (P18). Quality over count — six deep repos beats twelve shallow.</p>
+          <div class="links">
+            <a class="rl" href="https://docs.ragas.io" target="_blank" rel="noopener">RAGAS · RAG evaluation framework</a>
+            <a class="rl" href="https://streamlit.io/docs" target="_blank" rel="noopener">Streamlit docs (for dashboards)</a>
+          </div>
+        </div>
+      </div>
+      <div class="daily-row">
+        <span class="daily-time">21:00–21:30</span>
+        <div class="daily-act">
+          <b>Agile/Scrum vocabulary + optional CAPM (Month 37-40)</b>
+          <p>The free path: Atlassian's Agile Coach guides + Scrum.org materials. CAPM only as Y4 polish — skippable if budget is tight.</p>
+          <div class="links">
+            <a class="rl" href="https://www.atlassian.com/agile" target="_blank" rel="noopener">Atlassian Agile Coach (free)</a>
+            <a class="rl" href="https://www.scrum.org/resources/scrum-guide" target="_blank" rel="noopener">Scrum Guide (free)</a>
+            <a class="rl" href="https://www.pmi.org/certifications/certified-associate-capm" target="_blank" rel="noopener">CAPM · PMI (optional)</a>
+          </div>
+        </div>
+      </div>
+      <div class="daily-row">
+        <span class="daily-time">Weekend · Sat</span>
+        <div class="daily-act">
+          <b>SkillSelect EOI management + visa prep</b>
+          <p>EOI submitted Month 26-32. Year 4: track invitation rounds AND open the "would you consider sponsorship?" conversations with the 3-5 warmest contacts already cultivated since Year 1 Q3 (see the 6-stage 482 pipeline in the Jobs tab).</p>
+          <div class="links">
+            <a class="rl" href="https://immi.homeaffairs.gov.au" target="_blank" rel="noopener">immi.homeaffairs.gov.au</a>
+            <a class="rl" href="https://immi.homeaffairs.gov.au/visas/working-in-australia/skillselect" target="_blank" rel="noopener">SkillSelect · EOI portal</a>
+            <a class="rl" href="https://www.youtube.com/results?search_query=australia+189+190+491+invitation+rounds+mara+agent" target="_blank" rel="noopener">AU visa rounds · MARA YouTube</a>
+          </div>
+        </div>
+      </div>
+      <div class="daily-row">
+        <span class="daily-time">Weekend · Sun</span>
+        <div class="daily-act">
+          <b>LinkedIn engine + AU/DE networking (peak activity)</b>
+          <p>2 posts/week. Target 2-3 hiring managers/month, opened with a relevant project. 150-200 genuine relationships by Year 4.</p>
+          <div class="links">
+            <a class="rl" href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="rl" href="https://www.seek.com.au" target="_blank" rel="noopener">Seek · AU job board</a>
+            <a class="rl" href="https://www.stepstone.de" target="_blank" rel="noopener">StepStone · DE</a>
+            <a class="rl" href="https://www.xing.com" target="_blank" rel="noopener">XING · DE professional network</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <h3>Year 4 · all study materials</h3>
+    <div class="grid2">
+      <div class="res"><h4>RAGAS · RAG evaluation framework</h4><p>Open-source framework for measuring faithfulness, relevance and retrieval hit-rate. The "I measure AI quality" line that barely anyone else on a resume has.</p><div class="meta"><span>COST Free</span><span>VALUE Rare signal</span></div><div class="links"><a class="rl" href="https://docs.ragas.io" target="_blank" rel="noopener">RAGAS docs</a><a class="rl" href="https://github.com/explodinggradients/ragas" target="_blank" rel="noopener">RAGAS · GitHub</a></div></div>
+      <div class="res"><h4>Streamlit / Grafana (monitoring dashboards)</h4><p>For P18: watching all running automations, failures, latency, token spend. Streamlit for Python-native dashboards; Grafana if going production.</p><div class="meta"><span>COST Free</span><span>TIME 1-2 wks</span></div><div class="links"><a class="rl" href="https://streamlit.io/docs" target="_blank" rel="noopener">Streamlit docs</a><a class="rl" href="https://grafana.com/docs/grafana/latest/getting-started/" target="_blank" rel="noopener">Grafana getting started</a></div></div>
+      <div class="res"><h4>Atlassian Agile Coach + Scrum Guide</h4><p>Free, authoritative. Enough to hold delivery conversations abroad without buying the CAPM cert.</p><div class="meta"><span>COST Free</span><span>TIME 1-2 wks</span></div><div class="links"><a class="rl" href="https://www.atlassian.com/agile" target="_blank" rel="noopener">Atlassian Agile Coach</a><a class="rl" href="https://www.scrum.org/resources/scrum-guide" target="_blank" rel="noopener">Scrum Guide</a></div></div>
+      <div class="res"><h4>immi.homeaffairs.gov.au + SkillSelect</h4><p>EOI management, invitation-round tracking, occupation list monitoring. The only Australian source that counts.</p><div class="meta"><span>COST Free</span><span>RECOG Official</span></div><div class="links"><a class="rl" href="https://immi.homeaffairs.gov.au" target="_blank" rel="noopener">immi.homeaffairs.gov.au</a><a class="rl" href="https://immi.homeaffairs.gov.au/visas/working-in-australia/skillselect" target="_blank" rel="noopener">SkillSelect</a></div></div>
+      <div class="res"><h4>Job boards: AU + DE</h4><p>Seek and LinkedIn AU for Australia. StepStone, XING, Join.com, EnglishJobs.de, Berlin Startup Jobs for Germany.</p><div class="meta"><span>COST Free</span></div><div class="links"><a class="rl" href="https://www.seek.com.au" target="_blank" rel="noopener">Seek · AU</a><a class="rl" href="https://www.indeed.com.au" target="_blank" rel="noopener">Indeed AU</a><a class="rl" href="https://www.stepstone.de" target="_blank" rel="noopener">StepStone · DE</a><a class="rl" href="https://www.xing.com" target="_blank" rel="noopener">XING</a><a class="rl" href="https://berlinstartupjobs.com" target="_blank" rel="noopener">Berlin Startup Jobs</a><a class="rl" href="https://join.com" target="_blank" rel="noopener">Join · DE English-first</a><a class="rl" href="https://www.englishjobs.de" target="_blank" rel="noopener">EnglishJobs.de</a><a class="rl" href="https://www.make-it-in-germany.com/en/working-in-germany/job-listings" target="_blank" rel="noopener">make-it-in-germany · visa-friendly board</a></div></div>
+      <div class="res"><h4>Company + salary ground truth</h4><p>Glassdoor for AU salary bands and interview reports; Kununu is Germany's Glassdoor. Check every sponsored AU target against the AUD 79,499 floor before investing a tailored application.</p><div class="meta"><span>COST Free</span><span>VALUE Saves wasted applications</span></div><div class="links"><a class="rl" href="https://www.glassdoor.com" target="_blank" rel="noopener">Glassdoor</a><a class="rl" href="https://www.kununu.com" target="_blank" rel="noopener">Kununu</a></div></div>
+      <div class="res"><h4>CAPM · PMI (optional polish)</h4><p>~US$225-300 + membership. Employability only — zero visa points. Skip if budget is tight; do only as Y4 polish if time permits.</p><div class="meta"><span>COST ~US$225-300</span><span>TIME 2-3 mo</span><span>VALUE Employability only</span></div><div class="links"><a class="rl" href="https://www.pmi.org/certifications/certified-associate-capm" target="_blank" rel="noopener">CAPM · PMI</a></div></div>
+    </div>
+  </div>
+
+  <!-- ======= YEAR 5 ======= -->
+  <div class="yr-pane" id="res-y5">
+    <span class="yr-label y5">Year 5 · Jun 2030 – Jun 2031</span>
+    <p class="sub">Landing year. Visa granted, activation flight booked, relocation executed. P20 Open-Source Playbook published. On-ground: TFN, bank, SIM, Medicare in Week 1. Job secured within first 6 months of landing.</p>
+
+    <div class="callout" style="background:#EDE8F8;color:var(--ink)"><b>Year 5 focus areas: </b>
+      <span class="focus-pill" style="color:#6B4EAA;border-color:#6B4EAA">Visa lodgement + grant</span>
+      <span class="focus-pill" style="color:#6B4EAA;border-color:#6B4EAA">P20 Open-Source Playbook</span>
+      <span class="focus-pill" style="color:#6B4EAA;border-color:#6B4EAA">Relocation execution</span>
+      <span class="focus-pill" style="color:#6B4EAA;border-color:#6B4EAA">On-ground job search</span>
+      <span class="focus-pill" style="color:#6B4EAA;border-color:#6B4EAA">German B2 (if DE route)</span>
+      <span class="focus-pill" style="color:#6B4EAA;border-color:#6B4EAA">PR clock management</span>
+    </div>
+
+    <div class="daily-block">
+      <h4>📅 Daily study routine · Year 5 (pre-landing: 45 min/day · post-landing: on-the-job learning)</h4>
+      <div class="daily-row">
+        <span class="daily-time">Pre-landing</span>
+        <div class="daily-act">
+          <b>P20 Open-Source Playbook + portfolio final polish</b>
+          <p>Publish the patterns from P01-P19 as a documented, open framework. This is the long-tail career asset that keeps working after you land.</p>
+          <div class="links">
+            <a class="rl" href="https://github.com" target="_blank" rel="noopener">GitHub (publish playbook)</a>
+            <a class="rl" href="https://pages.github.com" target="_blank" rel="noopener">GitHub Pages (free hosting)</a>
+          </div>
+        </div>
+      </div>
+      <div class="daily-row">
+        <span class="daily-time">Pre-landing</span>
+        <div class="daily-act">
+          <b>Visa lodgement + medicals + police clearance</b>
+          <p>190/491: AUD 4,910 fee. 482: AUD 3,210 (often employer-paid). Medicals via DIBP-approved panel physician. PCC via Passport Seva.</p>
+          <div class="links">
+            <a class="rl" href="https://immi.homeaffairs.gov.au" target="_blank" rel="noopener">immi.homeaffairs.gov.au</a>
+            <a class="rl" href="https://www.mara.gov.au" target="_blank" rel="noopener">MARA agent register</a>
+            <a class="rl" href="https://passportindia.gov.in" target="_blank" rel="noopener">Passport Seva · PCC</a>
+          </div>
+        </div>
+      </div>
+      <div class="daily-row">
+        <span class="daily-time">Week 1 (AU)</span>
+        <div class="daily-act">
+          <b>Landing checklist: TFN + bank + Medicare + SIM</b>
+          <p>TFN via ATO online (same week). Bank account: CommBank or NAB (open before arrival via international app). Medicare enrolment at a Service Centre.</p>
+          <div class="links">
+            <a class="rl" href="https://www.ato.gov.au/individuals-and-families/tax-file-number" target="_blank" rel="noopener">ATO · TFN application</a>
+            <a class="rl" href="https://www.servicesaustralia.gov.au/medicare" target="_blank" rel="noopener">Medicare · Services Australia</a>
+            <a class="rl" href="https://www.commbank.com.au/personal/apply-online/download-the-app.html" target="_blank" rel="noopener">CommBank (open before arrival)</a>
+          </div>
+        </div>
+      </div>
+      <div class="daily-row">
+        <span class="daily-time">On-ground</span>
+        <div class="daily-act">
+          <b>Job secured · PR clock started</b>
+          <p>186 nomination at 2 years (482 route) or residency obligations met (190/491). German B2 on the ground if DE route chosen.</p>
+          <div class="links">
+            <a class="rl" href="https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/employer-nomination-scheme-186" target="_blank" rel="noopener">186 visa (PR from 482)</a>
+            <a class="rl" href="https://www.goethe.de/ins/au/en/spr/prf.html" target="_blank" rel="noopener">Goethe B2 in Australia</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <h3>Year 5 · migration reference sites</h3>
+    <div class="grid2">
+      <div class="res"><h4>immi.homeaffairs.gov.au + SkillSelect</h4><p>Points calculator, fees, occupation lists, invitation-round data. The only Australian source that counts; forums are commentary, this is law.</p><div class="meta"><span>COST Free</span><span>RECOG Official</span></div><div class="links"><a class="rl" href="https://immi.homeaffairs.gov.au" target="_blank" rel="noopener">immi.homeaffairs.gov.au</a><a class="rl" href="https://immi.homeaffairs.gov.au/visas/working-in-australia/skillselect" target="_blank" rel="noopener">SkillSelect</a></div></div>
+      <div class="res"><h4>make-it-in-germany.com + anabin + ZAB</h4><p>Chancenkarte self-check, degree recognition database, Statement of Comparability. Bookmark all three before any German step.</p><div class="meta"><span>COST Free; ZAB ≈ €208</span><span>RECOG Official</span></div><div class="links"><a class="rl" href="https://www.make-it-in-germany.com/en" target="_blank" rel="noopener">make-it-in-germany</a><a class="rl" href="https://anabin.kmk.org" target="_blank" rel="noopener">anabin</a><a class="rl" href="https://www.kmk.org/zab" target="_blank" rel="noopener">ZAB · kmk.org/zab</a></div></div>
+      <div class="res"><h4>YouTube ground truth: AU + DE</h4><p>MARA-registered agent channels for 189/190/491 round results. Simple Germany + Bharat in Germany for Chancenkarte reality.</p><div class="meta"><span>COST Free</span><span>VALUE Orientation, not law</span></div><div class="links"><a class="rl" href="https://www.youtube.com/results?search_query=australia+189+190+491+invitation+rounds+mara+agent" target="_blank" rel="noopener">AU 189/190/491 · search</a><a class="rl" href="https://www.youtube.com/@simplegermany" target="_blank" rel="noopener">Simple Germany</a><a class="rl" href="https://www.youtube.com/@BharatInGermany" target="_blank" rel="noopener">Bharat in Germany</a></div></div>
+      <div class="res"><h4>One paid MARA review session</h4><p>₹10-25K, once, before paying for any skills assessment. Confirm occupation code, evidence strategy and list availability. Highest-ROI spend in the plan.</p><div class="meta"><span>COST ₹10-25K</span><span>VALUE Highest ROI single spend</span></div><div class="links"><a class="rl" href="https://www.mara.gov.au" target="_blank" rel="noopener">MARA agent register</a></div></div>
+    </div>
+  </div>
+
+  <script>
+  function showYear(id, btn) {
+    document.querySelectorAll('.yr-pane').forEach(function(p){ p.classList.remove('active'); });
+    document.querySelectorAll('.yr-tab').forEach(function(t){ t.classList.remove('active'); });
+    var pane = document.getElementById('res-' + id);
+    if (pane) pane.classList.add('active');
+    if (btn) btn.classList.add('active');
+  }
+  </script>
+</section>
+
+<!-- ================= CERTIFICATIONS ================= -->
+<section id="certs">
+  <p class="eyebrow">Only credentials with real market or visa value</p>
+  <h2>Certifications, ranked and corrected</h2>
+  <p class="sub">Do these in order. The correction that matters: <b>no professional certification adds Australian visa points.</b> Points come from age, English, qualification, assessed experience, NAATI CCL, nomination and partner status. Certs buy interviews, not points.</p>
+  <div class="tblwrap"><table>
+    <tr><th>#</th><th>Certification</th><th>Cost</th><th>Time</th><th>AU value</th><th>DE value</th><th>Verdict</th></tr>
+    <tr><td class="n">1</td><td><b><a href="https://ielts.org" target="_blank" rel="noopener">IELTS Academic</a> / <a href="https://www.pearsonpte.com" target="_blank" rel="noopener">PTE Academic</a></b> 7+ each band</td><td class="n">₹18-18.5K</td><td class="n">3-5 mo prep</td><td>Gate + points</td><td>Gate (B2 English proof)</td><td><span class="badge go">Do first, Y1</span></td></tr>
+    <tr><td class="n">2</td><td><b><a href="https://www.naati.com.au/migration-assessments/ccl/" target="_blank" rel="noopener">NAATI CCL · Hindi</a></b> (community language)</td><td class="n">~AUD 220 (₹12-13K)</td><td class="n">4-8 wks prep</td><td><b>+5 points</b>, valid 3 yrs</td><td>n/a</td><td><span class="badge au">Sit in Y3, before EOI</span></td></tr>
+    <tr><td class="n">3</td><td><b><a href="https://www.coursera.org/professional-certificates/google-data-analytics" target="_blank" rel="noopener">Google Data Analytics</a></b> (Coursera)</td><td class="n">Free-₹8K</td><td class="n">4-6 mo</td><td>High</td><td>High</td><td><span class="badge go">Y1</span></td></tr>
+    <tr><td class="n">4</td><td><b><a href="https://www.coursera.org/learn/google-ai-essentials" target="_blank" rel="noopener">Google AI Essentials</a></b></td><td class="n">Free-₹3K</td><td class="n">2-3 wks</td><td>Medium</td><td>Medium</td><td><span class="badge go">Y1 quick win</span></td></tr>
+    <tr><td class="n">5</td><td><b><a href="https://aws.amazon.com/certification/certified-cloud-practitioner/" target="_blank" rel="noopener">AWS Cloud Practitioner (CLF-C02)</a></b></td><td class="n">US$100 (~₹8.5K)</td><td class="n">6-10 wks</td><td>High</td><td>High</td><td><span class="badge info">Y2</span></td></tr>
+    <tr><td class="n">6</td><td><b><a href="https://huggingface.co/learn/agents-course" target="_blank" rel="noopener">Hugging Face Agents certificate</a></b></td><td class="n">Free</td><td class="n">4-6 wks</td><td>High (2026 signal)</td><td>High</td><td><span class="badge info">Y2</span></td></tr>
+    <tr><td class="n">7</td><td><b><a href="https://www.anthropic.com/learn" target="_blank" rel="noopener">Anthropic Academy course badges</a></b> (Claude API, MCP)</td><td class="n">Free</td><td class="n">2-6 wks</td><td>Medium-high</td><td>Medium-high</td><td><span class="badge info">Y2, you already live here</span></td></tr>
+    <tr><td class="n">8</td><td><b><a href="https://learn.microsoft.com/en-us/credentials/certifications/power-bi-data-analyst-associate/" target="_blank" rel="noopener">PL-300 Power BI Data Analyst</a></b></td><td class="n">~₹10K</td><td class="n">2-3 mo</td><td>Medium</td><td>Medium-high</td><td><span class="badge dim">Y2-3 optional</span></td></tr>
+    <tr><td class="n">9</td><td><b><a href="https://www.goethe.de/ins/in/en/spr/prf.html" target="_blank" rel="noopener">Goethe</a> / <a href="https://www.telc.net" target="_blank" rel="noopener">telc</a> German A1→B2</b></td><td class="n">₹12-20K per level (telc often cheaper)</td><td class="n">18-24 mo to B1/B2</td><td>n/a</td><td>Essential for points + market</td><td><span class="badge de">Only if DE route</span></td></tr>
+    <tr><td class="n">10</td><td><b><a href="https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/" target="_blank" rel="noopener">AZ-900 Azure Fundamentals</a></b></td><td class="n">~₹5K</td><td class="n">3-4 wks</td><td>Low-medium</td><td>Medium (MS-heavy market)</td><td><span class="badge dim">Optional</span></td></tr>
+    <tr><td class="n">11</td><td><b><a href="https://www.pmi.org/certifications/certified-associate-capm" target="_blank" rel="noopener">CAPM (PMI)</a></b></td><td class="n">~US$225-300 + membership</td><td class="n">2-3 mo</td><td>Employability only · <b>0 visa points</b></td><td>Low-medium</td><td><span class="badge dim">Y4 polish, skippable</span></td></tr>
+  </table></div>
+  <div class="callout warn"><b>Budget guard-rail:</b> total certification spend across five years should stay under ₹70-90K excluding the English exam and German exams. Anything pitched to you above that (₹1L+ "AI certification programs", "guaranteed placement" courses) is buying their marketing, not your migration. Your portfolio is the expensive-looking asset, and it is nearly free.</div>
+</section>
+
+<!-- ================= GERMAN ================= -->
+<section id="german">
+  <p class="eyebrow">The primary runway, not an optional add-on</p>
+  <h2>German: A1 → B1 in Year 2, B2 by Year 3</h2>
+  <p class="sub">Because Germany is your primary destination, German is a Year-1 commitment, not a Year-3 maybe. The schedule is intentionally slow: start <b>Month 7</b> (after your 6-month Foundation Block is done and English IELTS prep is in motion), hit <b>B1 by end of Year 2</b> (the Chancenkarte unlock), <b>B2 by Year 3</b> (the real German job market). 30-40 min/day, every day, beats 2-hour weekend marathons that burn out by month four.</p>
+
+  <div class="grid4">
+    <div class="card de"><h4>A1 · M7-M12 of Year 1</h4><p><a href="https://learngerman.dw.com" target="_blank" rel="noopener">Nicos Weg A1</a> (DW, free) + <a href="https://apps.ankiweb.net" target="_blank" rel="noopener">Anki</a> top-1000 deck + <a href="https://www.duolingo.com" target="_blank" rel="noopener">Duolingo</a> streak as glue. <span class="mono">30 min/day</span>. Exam: <a href="https://www.goethe.de/ins/in/en/spr/prf.html" target="_blank" rel="noopener">Goethe</a>/<a href="https://www.telc.net" target="_blank" rel="noopener">telc</a> A1 (₹12-16K) is the Chancenkarte language baseline – book it for end of Year 1.</p></div>
+    <div class="card de"><h4>A2 · Year 2 H1</h4><p><a href="https://learngerman.dw.com" target="_blank" rel="noopener">Nicos Weg A2</a> + <a href="https://www.youtube.com/@DeutschFuerEuch" target="_blank" rel="noopener">Deutsch für Euch</a> grammar + first 10-minute self-recordings weekly. <span class="mono">40 min/day</span>. Certified A2 optional; the B1 certificate is the one that actually moves your application forward.</p></div>
+    <div class="card de"><h4>B1 · Year 2 H2 → end Y2</h4><p><a href="https://learngerman.dw.com" target="_blank" rel="noopener">Nicos Weg B1</a> + <a href="https://www.easygerman.fm" target="_blank" rel="noopener">Easy German podcast</a> on commute + 1-2 <a href="https://www.italki.com" target="_blank" rel="noopener">italki</a> sessions/week (₹600-1,200/hr). <b>Sit <a href="https://www.goethe.de/ins/in/en/spr/prf.html" target="_blank" rel="noopener">Goethe</a> or <a href="https://www.telc.net" target="_blank" rel="noopener">telc</a> B1</b> (₹14-20K) by Dec 2027: this is the Chancenkarte points level and Blue Card PR-accelerator level.</p></div>
+    <div class="card de"><h4>B2 · Year 3</h4><p>B2 textbook track (<a href="https://www.klett-sprachen.de" target="_blank" rel="noopener">Aspekte</a>/<a href="https://www.hueber.de/sicher" target="_blank" rel="noopener">Sicher!</a>) + weekly tutoring + German-language job-ad reading as study material. B2 certified opens the 70-80% of the German job market that A-levels cannot touch, and is the difference between English-only Berlin startups and the entire rest of the country.</p></div>
+  </div>
+
+  <h3>Weekly study template (B-track, ~6 hrs/week)</h3>
+  <div class="grid2">
+    <div class="card"><h4>Mon-Fri</h4>
+      <div class="slot"><span class="t">06:30</span><div><b>25 min · core lesson</b><p><a href="https://learngerman.dw.com" target="_blank" rel="noopener">Nicos Weg</a> / textbook unit. One unit fully, never two halves.</p></div></div>
+      <div class="slot"><span class="t">Commute</span><div><b>20-40 min · ears only</b><p><a href="https://www.easygerman.fm" target="_blank" rel="noopener">Easy German</a> or <a href="https://www.dw.com/de/deutsch-lernen/nachrichten/s-8030" target="_blank" rel="noopener">DW Langsam gesprochene Nachrichten</a>. Free time converted.</p></div></div>
+      <div class="slot"><span class="t">21:30</span><div><b>10 min · <a href="https://apps.ankiweb.net" target="_blank" rel="noopener">Anki</a></b><p>Spaced repetition is where vocabulary actually sticks. Non-negotiable, tiny.</p></div></div>
+    </div>
+    <div class="card"><h4>Weekend</h4>
+      <div class="slot"><span class="t">Sat</span><div><b>45-60 min · speaking</b><p><a href="https://www.italki.com" target="_blank" rel="noopener">italki</a> session or a 10-minute self-recording reviewed against a transcript.</p></div></div>
+      <div class="slot"><span class="t">Sun</span><div><b>45 min · writing + review</b><p>One short text (email, complaint, description), then review the week's errors.</p></div></div>
+      <div class="slot"><span class="t">Monthly</span><div><b>Progress check</b><p>One past-paper section per month; full mock exam 6 weeks before any booked exam.</p></div></div>
+    </div>
+  </div>
+
+  <h3>Exams and what they unlock</h3>
+  <div class="tblwrap"><table>
+    <tr><th>Level</th><th>Exam (India)</th><th>Cost</th><th>Unlocks</th></tr>
+    <tr><td><b>A1</b></td><td><b><a href="https://www.goethe.de/ins/in/en/spr/prf.html" target="_blank" rel="noopener">Goethe</a> / <a href="https://www.telc.net" target="_blank" rel="noopener">telc</a> A1</b></td><td class="n">₹12-16K</td><td><b>Chancenkarte language baseline:</b> the minimum certified German level the Chancenkarte recognises. End-of-Year-1 milestone.</td></tr>
+    <tr><td>A2</td><td><a href="https://www.goethe.de/ins/in/en/spr/prf.html" target="_blank" rel="noopener">Goethe</a> / <a href="https://www.telc.net" target="_blank" rel="noopener">telc</a> A2</td><td class="n">₹13-17K</td><td>+1 point on the Chancenkarte grid; momentum proof for visa interview. Skippable if you go straight to B1.</td></tr>
+    <tr><td><b>B1</b></td><td><b><a href="https://www.goethe.de/ins/in/en/spr/prf.html" target="_blank" rel="noopener">Goethe</a> / <a href="https://www.telc.net" target="_blank" rel="noopener">telc</a> B1</b></td><td class="n">₹14-20K</td><td><b>The pivot level:</b> stronger Chancenkarte score, Blue Card PR at 21 months instead of 27, basic interview survivability. End-of-Year-2 milestone.</td></tr>
+    <tr><td><b>B2</b></td><td><b><a href="https://www.goethe.de/ins/in/en/spr/prf.html" target="_blank" rel="noopener">Goethe</a> / <a href="https://www.telc.net" target="_blank" rel="noopener">telc</a> / <a href="https://www.osd.at" target="_blank" rel="noopener">ÖSD</a> B2</b></td><td class="n">₹16-22K</td><td>The real German job market. Most German-speaking ops roles screen here. End-of-Year-3 target.</td></tr>
+  </table></div>
+  <div class="callout de"><b>The English-first loophole, used as your Year-2 entry door:</b> Berlin/Munich startups and English-first companies (Zalando, HelloFresh, N26, Personio, and hundreds of smaller scale-ups) hire ops and automation people in English. Your Year-2 application strategy is: arrive on Chancenkarte with A1-B1 certified German on paper, work English-first while finishing B2 on the ground. You do not have to wait for B2 to start applying – but you do have to be honestly at B1 by the time you board the plane.</div>
+</section>
+
+<!-- ================= JOBS ================= -->
+<section id="jobs">
+  <p class="eyebrow">Converting skills into offers</p>
+  <h2>Target roles, salaries and the four strategies</h2>
+  <p class="sub">Ranked by probability for your profile (career switcher, zero technical baseline at start). Germany numbers are the primary plan; Australia numbers are the secondary 482 plan, where you must clear the sponsorship floor (<span class="mono">AUD 79,499</span> from 1 Jul 2026, so sponsored AU targets effectively start at ~80K).</p>
+
+  <div class="tblwrap"><table>
+    <tr><th>Role</th><th>DE salary</th><th>AU salary</th><th>Sponsor-friendly</th><th>Odds</th><th>Window</th></tr>
+    <tr><td><b>AI Operations Specialist</b> (SME/scale-up)</td><td class="n">€48-65K</td><td class="n">$80-100K</td><td>High (DE), High (AU)</td><td class="n">60%</td><td class="n">2028-31</td></tr>
+    <tr><td><b>Workflow Automation Analyst / Engineer</b></td><td class="n">€50-68K</td><td class="n">$80-105K</td><td>High</td><td class="n">55%</td><td class="n">2028-31</td></tr>
+    <tr><td><b>Digital Operations Coordinator</b> (EdTech/SaaS)</td><td class="n">€42-55K</td><td class="n">$70-90K</td><td>Medium (salary floor risk in AU)</td><td class="n">65%</td><td class="n">2028-30</td></tr>
+    <tr><td><b>Business Process Analyst</b> (SME consultancy)</td><td class="n">€45-60K</td><td class="n">$75-95K</td><td>Medium</td><td class="n">50%</td><td class="n">2028-31</td></tr>
+    <tr><td><b>Knowledge / AI Tools Implementation Specialist</b></td><td class="n">€52-68K</td><td class="n">$80-105K</td><td>High</td><td class="n">50%</td><td class="n">2029-31</td></tr>
+    <tr><td><b>Junior Data / Reporting Analyst</b></td><td class="n">€42-55K</td><td class="n">$70-88K</td><td>High</td><td class="n">55%</td><td class="n">2028-30</td></tr>
+    <tr><td><b>Customer Operations / Success (SaaS)</b></td><td class="n">€40-55K</td><td class="n">$65-85K</td><td>Lower in AU (often under floor)</td><td class="n">70%</td><td class="n">2028-30</td></tr>
+    <tr><td><b>RAG / LLM Integration Specialist</b></td><td class="n">€60-85K</td><td class="n">$100-130K</td><td>High</td><td class="n">25%</td><td class="n">2030-31</td></tr>
+  </table></div>
+  <p class="sub" style="margin-top:6px">Primary LinkedIn headline from end of Year 2: <b>"AI Operations &amp; Workflow Automation"</b>. Searchable, internationally understood, accurate to where your portfolio actually is. Resist anything more senior than the work you can prove.</p>
+
+  <h3>The four strategies</h3>
+  <div class="grid2">
+    <div class="card go"><h4>1 · LinkedIn engine</h4>
+      <ul class="tick go">
+        <li>Headline: role + proof, e.g. "AI Operations &amp; Automation · I build n8n + LLM systems that save SME teams 8-10 hrs/week".</li>
+        <li>1 post/week from Year 2 (after first 2 projects shipped), 2/week from Year 3. Build logs and lessons, never opinions on things you have not built.</li>
+        <li>Featured section: 3 best projects + your "what I built this year" recap post.</li>
+        <li>Creator mode on; tools tagged (n8n, LangChain, Claude, Make) so search finds you.</li>
+      </ul>
+    </div>
+    <div class="card info"><h4>2 · Resume, per market</h4>
+      <ul class="tick">
+        <li><b>Germany:</b> CV (Lebenslauf) 1-2 pages, clean reverse-chronological; photo now optional, skip it; short tailored cover letter still matters and should be in German from Year 3.</li>
+        <li><b>Australia:</b> 2-3 pages is normal; achievement bullets with numbers; no photo, no age, no marital status; spell it "organisation".</li>
+        <li>Every bullet = verb + system + measured outcome. "Built n8n pipeline ingesting 5K monthly support emails into a tagged sheet, cutting triage time from 4 hrs/day to 30 min."</li>
+        <li>One master CV, then a tailored variant per application. ATS-safe formatting, no tables in the body, no graphics.</li>
+      </ul>
+    </div>
+    <div class="card au"><h4>3 · Portfolio presentation</h4>
+      <ul class="tick au">
+        <li>GitHub profile README = a landing page: who you help, 6 pinned projects, one architecture diagram, contact.</li>
+        <li>Each repo: Problem → Build → Stack → Outcome-with-number → Next. A 60-second Loom beats paragraphs for recruiters.</li>
+        <li>One canonical case-study post per flagship project, cross-posted to LinkedIn.</li>
+        <li>Recruiters skim for 90 seconds. Design for the skim; reward the dig.</li>
+      </ul>
+    </div>
+    <div class="card de"><h4>4 · Networking quotas</h4>
+      <ul class="tick de">
+        <li>Y1-2: 5-8/mo Indians working in DE ops/automation (warm intros via LinkedIn, ask about their journey, never for referrals first) · 3-4/mo in AU.</li>
+        <li>Y3: 4-5 DE recruiters/mo at English-first companies + 3-4 AU recruiters; warm up via comments for 4-6 weeks before connecting.</li>
+        <li>Y4: 2-3 hiring managers/mo, opened with a relevant project, value first.</li>
+        <li>Boards: <a href="https://www.stepstone.de" target="_blank" rel="noopener">StepStone</a>, <a href="https://www.xing.com" target="_blank" rel="noopener">XING</a>, <a href="https://join.com" target="_blank" rel="noopener">Join.com</a>, <a href="https://englishjobs.de" target="_blank" rel="noopener">EnglishJobs.de</a>, <a href="https://berlinstartupjobs.com" target="_blank" rel="noopener">Berlin Startup Jobs</a>, <a href="https://www.make-it-in-germany.com" target="_blank" rel="noopener">Make it in Germany</a> · <a href="https://www.seek.com.au" target="_blank" rel="noopener">Seek</a>, LinkedIn AU, <a href="https://au.indeed.com" target="_blank" rel="noopener">Indeed AU</a>.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="callout go"><b>The referral math that justifies all of this:</b> one warm referral from a DE-based connection converts better than a hundred cold applications. The quotas above produce roughly 120-180 genuine relationships by Year 4; you only need three of them to vouch for you once.</div>
+
+  <h3>The Germany pipeline · your primary play, starting Year 1 Month 7</h3>
+  <p class="sub">Chancenkarte is built for exactly your profile: enter Germany legally, look for work locally for up to a year, then transition to a work visa or Blue Card when you land an offer. The pipeline below is sequenced so the visa application itself is the <i>easy</i> step at the end of Year 2 – everything before it is the work that earns the points and builds the warm contacts.</p>
+  <div class="tblwrap"><table>
+    <tr><th>Stage</th><th>Window</th><th>Activity</th><th>Output</th></tr>
+    <tr><td>0 · Foundation</td><td class="n">Y1 M1-M6</td><td>Foundation Block (computer literacy, English IELTS prep, first tool exposure). German has not started yet. Focus is keeping daily-hour discipline.</td><td>Capability to learn; one finished IELTS mock</td></tr>
+    <tr><td>1 · German A1 begins</td><td class="n">Y1 M7-M12</td><td>Start <a href="https://learngerman.dw.com" target="_blank" rel="noopener">Nicos Weg A1</a> · LinkedIn follows 30 DE-based AI ops practitioners · IELTS test booked or sat · first 2 projects (P01-P02) shipped.</td><td>A1 certified by end of Y1 · IELTS 7.0+ · 2 public projects</td></tr>
+    <tr><td>2 · German A2-B1 + portfolio</td><td class="n">Y2 H1</td><td>Through A2 to B1 · ship P03-P05 · build the 50-company target list (DE scale-ups hiring ops/automation, Berlin/Munich/Hamburg focus, English-first OK) · 5-8 informational conversations/mo with DE-based Indians in similar roles.</td><td>B1 in sight · 5 public projects · 30 DE LinkedIn connections accepting your follows</td></tr>
+    <tr><td>3 · B1 certified · Chancenkarte points</td><td class="n">Y2 H2</td><td><b>Sit Goethe B1</b> (end of Y2) · run the <a href="https://www.make-it-in-germany.com/en/visa-residence/types/chancenkarte/points-calculator" target="_blank" rel="noopener">Chancenkarte points calculator</a> · gather all documents (degree equivalency via <a href="https://anabin.kmk.org" target="_blank" rel="noopener">Anabin</a>, certs, B1 certificate, IELTS, work experience letters).</td><td>B1 certificate · Chancenkarte points sheet ≥6 · documents ready</td></tr>
+    <tr><td>4 · Chancenkarte application</td><td class="n">Y3 Q1</td><td>Apply at the German consulate (Mumbai/Delhi/Bangalore/Chennai/Kolkata). Show ₹6-8L blocked funds proof or sponsor letter. Processing: <span class="mono">8-16 weeks</span>.</td><td>Chancenkarte issued · 12-month job-seeking residence</td></tr>
+    <tr><td>5 · Move &amp; on-the-ground search</td><td class="n">Y3 Q2-Q4</td><td>Land in Germany. Spend ~3-6 months job-searching locally. Apply heavily to English-first scale-ups; attend meetups (search Eventbrite Berlin/Munich for "AI ops", "automation", "n8n", "no-code") for in-person warm intros.</td><td>One job offer in hand within 6-9 months of arrival</td></tr>
+    <tr><td>6 · Convert to work visa or Blue Card</td><td class="n">Y3 Q4 / Y4 Q1</td><td>Convert Chancenkarte → work visa (most jobs) or EU Blue Card (if offer ≥ €48,300 / €43,759 for shortage occupations in 2026 – ops/IT often qualifies). Bonus: B1 cuts Blue Card PR clock from 27 to 21 months.</td><td>Full work authorisation · PR clock running</td></tr>
+  </table></div>
+  <div class="callout warn"><b>Honest base rates:</b> roughly 60-70% of well-prepared Chancenkarte holders land a job within their 12-month window. The other 30-40% return home, usually because (a) their German is weaker than claimed, (b) they did not run a real on-the-ground job search, or (c) they assumed remote interviews would convert at India base rates. The plan must include 6 months of arrival savings (₹4-6L) and an explicit return plan.</div>
+
+  <h3>The 482 pipeline · your secondary plan, opens in Year 3</h3>
+  <p class="sub">Australia is structurally harder for your profile because the points-tested routes (190, 491) are effectively closed by the age cliff at 33. 482 employer sponsorship is the only live AU door, and it is a chicken-and-egg problem: AU employers rarely sponsor offshore candidates with no AU work history. This pipeline only opens after Year 2 once you have shippable projects and (likely) Germany is already running.</p>
+  <div class="tblwrap"><table>
+    <tr><th>Stage</th><th>Window</th><th>Activity</th><th>Output</th></tr>
+    <tr><td>1 · AU visibility</td><td class="n">Y2 Q3-Q4</td><td>Switch LinkedIn to also surface in AU recruiter searches. Follow 20 AU-based AI ops practitioners. Comment thoughtfully for 6-8 weeks before connecting.</td><td>30-40 AU-based connections recognising your name</td></tr>
+    <tr><td>2 · Sponsor research</td><td class="n">Y3 Q1-Q2</td><td>Build a structured list of <b>40 AU companies</b> that have sponsored 482s in the last 12 months. Data: <a href="https://immi.homeaffairs.gov.au" target="_blank" rel="noopener">Home Affairs sponsor list</a>, <a href="https://www.seek.com.au" target="_blank" rel="noopener">Seek</a> "visa sponsorship" filter. Tier by AI/ops fit, 50-500 employee sweet spot, recent ops hires.</td><td>40-company spreadsheet with sponsorship signal column</td></tr>
+    <tr><td>3 · Warm conversations</td><td class="n">Y3 Q3-Y4 Q1</td><td>Open 10-15 conversations with employees inside those companies. Not asking for jobs. Asking how their AI tooling actually works. Offer your DE/freelance case studies as value-first proof.</td><td>10-15 informational conversations logged, 3-5 ongoing relationships</td></tr>
+    <tr><td>4 · Sponsorship conversation</td><td class="n">Y4 Q2-Q3</td><td>The "I'm exploring AU relocation, would you consider sponsorship for the right fit?" conversation, opened only with the warmest 3-5 contacts.</td><td>1-2 companies actively considering, 5-10 in pipeline</td></tr>
+    <tr><td>5 · Offer</td><td class="n">Y4 Q4 / Y5</td><td>Formal applications to warm-pipeline companies + 5-10 cold applications/week to fresh 482 postings on Seek/LinkedIn.</td><td>One 482 offer · 80K+ AUD floor cleared</td></tr>
+  </table></div>
+  <div class="callout warn"><b>The 482 reality:</b> roughly 1 in 30-50 serious offshore candidates lands a 482 within 18 months of structured outreach. If by Y4 Q3 you have zero "would you consider sponsorship" conversations open and Germany is already working, accept that AU is the lower-probability path and focus on PR in Germany instead.</div>
+</section>
+
+<!-- ================= MONEY ================= -->
+<section id="money">
+  <p class="eyebrow">What it actually costs, in 2026 rupees</p>
+  <h2>Financial plan</h2>
+  <p class="sub">FX assumptions: <span class="mono">EUR ≈ ₹105</span>, <span class="mono">AUD ≈ ₹58</span> (mid-2026). Re-check rates before any large transfer; a 5% currency move shifts these totals by ₹1L+. Germany is costed as the primary deployment; Australia 482 is costed as the secondary (and only) AU route still available to you.</p>
+
+  <h3>🇩🇪 Germany cost sheet (Chancenkarte → work visa, primary route)</h3>
+  <div class="tblwrap"><table>
+    <tr><th>Item</th><th>Amount</th><th>Note</th></tr>
+    <tr><td>English exam + prep (incl. 1 retake buffer)</td><td class="n">₹20-40K</td><td>IELTS for Chancenkarte language points and job applications</td></tr>
+    <tr><td>German exams (A1 → B1, A2 optional)</td><td class="n">₹30-50K total</td><td>Goethe or telc; A1 end of Y1, B1 end of Y2</td></tr>
+    <tr><td>ZAB Statement of Comparability</td><td class="n">€208 ≈ ₹22K</td><td>Degree recognition via <a href="https://anabin.kmk.org" target="_blank" rel="noopener">Anabin</a>; order in Y2, processing takes 3-4 months</td></tr>
+    <tr><td>Certifications (Years 1-3 total)</td><td class="n">₹60-80K</td><td>Google Data Analytics, AI Essentials, AWS CCP, n8n, etc.</td></tr>
+    <tr><td>Blocked account (Sperrkonto)</td><td class="n">€13,092 ≈ ₹13.7-14L</td><td><b>Not a fee.</b> Your own living money, paid back at ~€1,091/month while you job-hunt. Must exist upfront; you spend it on yourself.</td></tr>
+    <tr><td>Visa fee + health insurance (incoming, ~6 mo)</td><td class="n">€75 + €400-700 ≈ ₹50-80K</td><td>Insurance must meet BAMF "incoming" standards</td></tr>
+    <tr><td>Flight + setup (deposit, registration, transit)</td><td class="n">₹1-1.5L</td><td>German rental deposits are typically 2-3 cold months' rent</td></tr>
+    <tr><td>Emergency buffer (beyond blocked account)</td><td class="n">₹2-3L</td><td>For the bad-case month 10-12 scenario</td></tr>
+    <tr><td><b>Liquid corpus needed</b></td><td class="n"><b>₹17-22L</b></td><td>of which ~₹14L returns to you as monthly living money</td></tr>
+  </table></div>
+
+  <h3>🇦🇺 Australia cost sheet (482 only, secondary)</h3>
+  <div class="tblwrap"><table>
+    <tr><th>Item</th><th>Amount</th><th>Note</th></tr>
+    <tr><td>English exam + prep</td><td class="n">₹20-40K</td><td>Shared with DE plan</td></tr>
+    <tr><td>Skills assessment (often skippable on 482)</td><td class="n">₹0-80K</td><td>Most Core Skills nominations for Indian nationals still need VETASSESS; keep ₹70-80K earmarked until a MARA agent confirms otherwise</td></tr>
+    <tr><td>MARA agent review (one session)</td><td class="n">₹10-25K</td><td>Worth it once you have a sponsor in conversation</td></tr>
+    <tr><td>Visa application charge (482)</td><td class="n">AUD 3,210 ≈ ₹1.9L</td><td>Often employer-paid; some sponsors split it</td></tr>
+    <tr><td>Medicals + PCC + apostilles</td><td class="n">₹15-25K</td><td>Both countries effectively need this set</td></tr>
+    <tr><td>Flight + first 3 months living</td><td class="n">AUD 8-12K ≈ ₹4.6-7L</td><td>Sydney/Melbourne floor; cheaper in Adelaide/Brisbane</td></tr>
+    <tr><td>Emergency buffer</td><td class="n">₹3-5L</td><td>Untouchable</td></tr>
+    <tr><td><b>Total corpus needed (482, sponsor pays some)</b></td><td class="n"><b>₹10-15L</b></td><td>Less than DE because no blocked account; but sponsor probability is much lower</td></tr>
+  </table></div>
+  <p class="sub" style="margin-top:6px">If by Year 3 the Germany runway is live and the AU pipeline still has zero sponsorship conversations, do not double-fund both. Pick Germany, deploy the corpus, and treat AU as opportunistic if a sponsor materialises later.</p>
+
+  <h3>The savings ladder</h3>
+  <div class="years">
+    <div class="yr"><span class="y">Y1 · 2026-27</span><b class="mono">₹1.5-2L</b><p>₹8-12K/month auto-transfer (lower in Y1 because exam fees come out of cash). Separate named account, opened in Month 1.</p></div>
+    <div class="yr"><span class="y">Y2 · 2027-28</span><b class="mono">₹4-6L total</b><p>Salary growth + first paid freelance income from Y2 H2. German exam fees absorbed. Certs paid from a separate ₹2K/month skills budget.</p></div>
+    <div class="yr"><span class="y">Y3 · 2028-29</span><b class="mono">₹9-12L total</b><p>ZAB + visa + insurance + flights paid this year (~₹2-3L). Freelance should now add ₹5-15K/month. This is the year Chancenkarte gets lodged.</p></div>
+    <div class="yr"><span class="y">Y4 · 2029-30</span><b class="mono">₹15-19L total</b><p>Blocked account funded (~₹14L) ahead of departure. Corpus is now untouchable for anything except the move.</p></div>
+    <div class="yr"><span class="y">Y5 · 2030-31</span><b class="mono">₹17-22L deployed</b><p>Flights, landing costs, first-quarter living. Emergency fund stays in India, intact.</p></div>
+  </div>
+
+  <div class="callout info"><b>Emergency fund rule:</b> keep 6 months of Indian living expenses (₹1.5-3L for most single people) in a separate liquid account that is <i>not</i> the migration corpus and is never counted in the ladder above. If the migration fund and the emergency fund are the same money, one family medical event resets the whole plan by two years.</div>
+
+  <h3>Return on investment, plainly</h3>
+  <div class="grid2">
+    <div class="card de"><h4>Germany case (primary)</h4><p>Automation/Ops role at <span class="mono">€48-55K</span> ≈ <span class="mono">₹50-58L</span> gross ≈ <span class="mono">€30-36K</span> net ≈ <span class="mono">₹32-38L</span>. Berlin living costs leave <span class="mono">€6-12K/yr</span> savings potential. The blocked account returns to you as living money, so true sunk cost is ~₹3-4L. Slower salary curve than AU, but the door is open at your age and EU mobility unlocks once PR clears.</p></div>
+    <div class="card au"><h4>Australia case (secondary, 482 only)</h4><p>AI Operations Specialist at <span class="mono">AUD 80-95K</span> ≈ <span class="mono">₹46-55L</span> gross ≈ <span class="mono">AUD ~62-72K</span> after tax ≈ <span class="mono">₹36-42L</span>. Even after Sydney/Melbourne living costs, realistic savings run <span class="mono">AUD 12-22K/yr</span> (₹7-13L). Higher ceiling than Germany, but the offshore-to-482 conversion rate is the bottleneck, not the salary.</p></div>
+  </div>
+</section>
+
+<!-- ================= DAILY ================= -->
+<section id="daily">
+  <p class="eyebrow">The plan is the calendar</p>
+  <h2>How each day runs</h2>
+  <p class="sub">Built around a full-time job and zero starting technical baseline. No heroics, no 4 AM fantasy schedules. Morning gets the hard skill because your brain is freshest; evening gets video-based learning because it survives tiredness. The commute is free study time, claimed. Year 1 is longer than later years because you have to build the muscle to learn this stuff at all.</p>
+
+  <h3>Year 1 · 120 min/day · Foundation Block + English</h3>
+  <div class="grid2">
+    <div class="card"><h4>Weekdays (M1-M6: Foundation Block)</h4>
+      <div class="slot"><span class="t">06:30</span><div><b>English exam practice · 30 min</b><p>Mon Writing T2 · Tue Reading · Wed Listening · Thu Speaking (record yourself) · Fri Writing T1.</p></div></div>
+      <div class="slot"><span class="t">Commute</span><div><b><a href="https://www.youtube.com/@ieltsliz" target="_blank" rel="noopener">IELTS Liz</a> / listening tests</b><p>Audio only. Zero extra time cost, 30-60 min of passive band points.</p></div></div>
+      <div class="slot"><span class="t">09-18</span><div><b>Day job</b><p>Wherever you currently work. The plan does not assume your day job teaches you anything technical. Show up, do it well, leave on time, then learn.</p></div></div>
+      <div class="slot"><span class="t">20:00</span><div><b>CS50P + computer literacy · 90 min</b><p><a href="https://cs50.harvard.edu/python/" target="_blank" rel="noopener">CS50P</a> lectures + problem sets. Slow pace, no skipping, no LLM helping you write the answers. If you cannot finish a problem set, repeat the previous lecture before continuing.</p></div></div>
+    </div>
+    <div class="card"><h4>Weekdays (M7-M12: Beginner Block)</h4>
+      <div class="slot"><span class="t">06:30</span><div><b>English exam practice · 30 min</b><p>Same rotation as M1-M6.</p></div></div>
+      <div class="slot"><span class="t">19:30</span><div><b>German A1 · 30 min</b><p><a href="https://learngerman.dw.com" target="_blank" rel="noopener">Nicos Weg A1</a> – one unit per session, no two halves. <a href="https://apps.ankiweb.net" target="_blank" rel="noopener">Anki</a> top-1000 deck at the end.</p></div></div>
+      <div class="slot"><span class="t">20:30</span><div><b>Build + course · 60 min</b><p>Either <a href="https://www.coursera.org/professional-certificates/google-data-analytics" target="_blank" rel="noopener">Google Data Analytics</a> lessons, or P01-P02 project work once Foundation Block exits. One thing per session, never both.</p></div></div>
+    </div>
+  </div>
+  <div class="grid2">
+    <div class="card"><h4>Weekends Y1</h4>
+      <div class="slot"><span class="t">Sat 09:00</span><div><b>Full mock test or deep practice · 2.5 h</b><p>Alternate Saturdays: full timed IELTS mock. Off-weeks: review and self-grade the week's writing.</p></div></div>
+      <div class="slot"><span class="t">Sat 12:00</span><div><b>GitHub · 1-1.5 h</b><p>M1-M3: practice Git workflow on throwaway repos · M4-M6: document CS50P exercises · M7+: project README work. One README per weekend compounds into a portfolio.</p></div></div>
+      <div class="slot"><span class="t">Sun 10:00</span><div><b>Build or extend · 1.5 h</b><p>M1-M6: small scripts only, no portfolio commits. M7+: build the quarter's project (P01 first, smallest). Rule: never paste code you cannot explain back, line by line.</p></div></div>
+      <div class="slot"><span class="t">Sun 12:00</span><div><b>Visa research · 30 min max</b><p>One video or one official page (<a href="https://www.make-it-in-germany.com" target="_blank" rel="noopener">Make it in Germany</a>, <a href="https://immi.homeaffairs.gov.au" target="_blank" rel="noopener">Home Affairs</a>). Informed, not obsessed.</p></div></div>
+    </div>
+    <div class="card"><h4>Why 120 min, honestly</h4>
+      <p>You are starting with zero technical background. People starting from zero need roughly 2× the daily hours of someone with a CS degree to hit the same Y1 milestones, because every concept (variables, files, requests, terminals) is new. This is not a permanent overhead – Year 2 drops to 90 min/day once the fundamentals are real. But trying to compress Y1 to 60 min is the single most common failure mode for career switchers at this stage.</p>
+      <p style="margin-top:8px"><b>Bad day rule:</b> the morning 30 min is sacred. Skip the evening if you have to. A daily 30 min for 365 days beats a heroic 4-hour weekend that disappears by month 4.</p>
+    </div>
+  </div>
+
+  <h3>Year 2 · 90 min/day · German B1 + projects</h3>
+  <div class="grid2">
+    <div class="card"><h4>Weekdays</h4>
+      <div class="slot"><span class="t">06:30</span><div><b>German A2 → B1 · 30 min</b><p>The primary language commitment. Track A textbook unit + Anki. No two halves; finish one unit per session.</p></div></div>
+      <div class="slot"><span class="t">Commute</span><div><b>German audio</b><p><a href="https://www.easygerman.fm" target="_blank" rel="noopener">Easy German</a> / <a href="https://www.dw.com/de/deutsch-lernen/nachrichten/s-8030" target="_blank" rel="noopener">DW Langsam gesprochene</a>. Free time converted.</p></div></div>
+      <div class="slot"><span class="t">20:30</span><div><b>Build time · 60 min</b><p>Python, n8n workflows, project of the quarter (P03-P05). Code beats courses from here on.</p></div></div>
+      <div class="slot"><span class="t">21:30</span><div><b>LinkedIn · 10 min, Tue + Thu only</b><p>Post what you built or learned. Small effort, compounding visibility.</p></div></div>
+    </div>
+    <div class="card"><h4>Weekends</h4>
+      <div class="slot"><span class="t">Sat 09:00</span><div><b>Project milestone · 2 h</b><p>Project sprint to finish the week's feature, or German speaking recording reviewed against transcript.</p></div></div>
+      <div class="slot"><span class="t">Sat 11:00</span><div><b>Portfolio · 1.5 h</b><p>New project or upgrade an old README with numbers and screenshots.</p></div></div>
+      <div class="slot"><span class="t">Sun 10:00</span><div><b>Paperwork groundwork · 1 h</b><p>One document per weekend: experience letters, payslips archive, degree apostille research, <a href="https://anabin.kmk.org" target="_blank" rel="noopener">Anabin</a> check.</p></div></div>
+      <div class="slot"><span class="t">Sun 11:00</span><div><b>Networking · 1 h</b><p>5-8 DE-based professionals contacted per month via warm intros. The connection matters more than the message.</p></div></div>
+    </div>
+  </div>
+
+  <h3>Year 3+ · 60 min/day · execution mode</h3>
+  <div class="grid2">
+    <div class="card"><h4>Weekdays</h4>
+      <div class="slot"><span class="t">06:30</span><div><b>German maintenance · 20 min</b><p><a href="https://apps.ankiweb.net" target="_blank" rel="noopener">Anki</a> + one audio episode. Losing B1 now would waste two years of mornings.</p></div></div>
+      <div class="slot"><span class="t">20:30</span><div><b>Applications + outreach · 30 min</b><p>2 tailored applications or 1 personalised connection to a DE/AU professional. Every weekday.</p></div></div>
+      <div class="slot"><span class="t">21:00</span><div><b>Alternating block · 10 min</b><p>Visa checklist item one day, two spoken interview answers the next. Out loud, timed.</p></div></div>
+    </div>
+    <div class="card"><h4>Weekends</h4>
+      <div class="slot"><span class="t">Sat 09:00</span><div><b>Deep job-hunt session · 2 h</b><p>Research 5 target companies, send 3 strong tailored applications. Quality over spray.</p></div></div>
+      <div class="slot"><span class="t">Sat 11:00</span><div><b>Visa admin · 1 h</b><p>One checklist section per weekend; the Chancenkarte application finishes itself in 8-12 weeks.</p></div></div>
+      <div class="slot"><span class="t">Sun 10:00</span><div><b>Portfolio + LinkedIn · 1 h</b><p>Keep shipping in public. Recruiters check recency before they check depth.</p></div></div>
+    </div>
+  </div>
+
+  <h3>Six golden rules</h3>
+  <div class="grid3">
+    <div class="card"><h4>1 · Morning = hard skill</h4><p>Retention is highest before work. IELTS writing and German grammar live at 6:30, video lectures live at night.</p></div>
+    <div class="card"><h4>2 · Never skip the morning</h4><p>On bad days, do only the 30-minute morning block. Daily 30 beats weekend 180, every time, forever.</p></div>
+    <div class="card"><h4>3 · One subject per session</h4><p>Never split a block between two subjects. Context switching is where retention goes to die.</p></div>
+    <div class="card"><h4>4 · Mock every two weeks</h4><p>English: full timed test. Code: a script written from scratch. German: 10-minute recording. Measured, not felt.</p></div>
+    <div class="card"><h4>5 · Log every day</h4><p>One line: what, how long, one thing learned. In a year this log is your discipline evidence and your story.</p></div>
+    <div class="card"><h4>6 · Commute = ears</h4><p>Listening practice or language audio, every commute. It is 150+ free hours a year; claim them.</p></div>
+  </div>
+</section>
+
+<!-- ================= PLAN ================= -->
+<section id="plan">
+  <p class="eyebrow">Execution only, no motivation</p>
+  <h2>Master action plan</h2>
+  <p class="sub">Three zoom levels: the next 90 days in detail, the next 12 months by name, and the five years as committed milestones. Anchored to a June 2026 start; shift month labels if you begin later, never shift the sequence. The Foundation Block (M1-M6) is the gate – do not push beyond it on schedule, push when the exit test passes.</p>
+
+  <h3>The first 90 days · Foundation Block (first half)</h3>
+  <div class="grid3">
+    <div class="card go"><h4>Month 1 · Computer literacy + English start</h4>
+      <ul class="tick go">
+        <li>Public GitHub account created with professional username; profile README is one paragraph saying who you are and what you are learning.</li>
+        <li>VS Code or Cursor installed; terminal opened daily; you can navigate folders without a mouse by week 3.</li>
+        <li>CS50P enrolled; lectures 1-2 watched (re-watched as needed); first 2 problem sets attempted, even if not perfect.</li>
+        <li>IELTS prep enrolled (<a href="https://www.britishcouncil.in" target="_blank" rel="noopener">British Council</a> or self-study); diagnostic mock taken to find honest starting band; target exam date pencilled for Month 8.</li>
+        <li>LinkedIn headline updated to a learner-honest version: "Operations professional learning Python &amp; automation"; banner added; one introductory post.</li>
+        <li>Migration savings account opened, ₹8-12K/month auto-transfer set up.</li>
+      </ul>
+    </div>
+    <div class="card go"><h4>Month 2 · Python basics + Git</h4>
+      <ul class="tick go">
+        <li>CS50P lectures 3-4 completed; problem sets shipping (not skipping).</li>
+        <li><a href="https://learngitbranching.js.org" target="_blank" rel="noopener">Learn Git Branching</a> levels 1-4 done; you can `git init`, `git add`, `git commit`, `git push` without a tutorial open.</li>
+        <li>First throwaway Python script committed and pushed: read a text file, print line counts.</li>
+        <li>20 personalised connections on LinkedIn: people in India who do AI ops or automation. No DMs about jobs yet.</li>
+        <li>First full IELTS mock test, honestly scored; weakest band identified.</li>
+      </ul>
+    </div>
+    <div class="card go"><h4>Month 3 · Python intermediate + first proper script</h4>
+      <ul class="tick go">
+        <li>CS50P lectures 5-6 completed; you can write loops, conditionals, and read/write files without copying.</li>
+        <li>First CSV-handling script: read a CSV with Python's csv module, filter rows by a condition, write a new CSV. From scratch, no LLM helper.</li>
+        <li><a href="https://www.coursera.org/learn/google-ai-essentials" target="_blank" rel="noopener">Google AI Essentials</a> started in parallel (light, gives a quick win).</li>
+        <li>10 more LinkedIn connections; 2 actual conversations (just questions, no asks).</li>
+        <li>Second IELTS mock; trajectory clear; decide whether exam date stays at Month 8 or moves to Month 9.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="callout warn"><b>Honest milestone check at end of Month 3:</b> if you cannot read and write CSVs in Python without a tutorial, you are still inside the Foundation Block. That is fine. Continue M4-M6 doing the same thing, just deeper. The exit test (a real Python script that calls Claude's API and writes a CSV, written without tutorials or LLM-generated code) is what graduates you from Foundation Block to project work. People starting from zero need this honestly – there is no shortcut.</div>
+
+  <h3>The next 12 months, by name</h3>
+  <div class="tblwrap"><table>
+    <tr><th>Month</th><th>Focus</th><th>Ship by month-end</th></tr>
+    <tr><td class="n">Jun 2026</td><td>Setup + CS50P start (Month 1 above)</td><td>GitHub live · hello-world script pushed · CS50P enrolled · savings auto-transfer on</td></tr>
+    <tr><td class="n">Jul 2026</td><td>Python + Git (Month 2 above)</td><td>CS50P lecture 4 · Learn Git Branching done · first throwaway script · first IELTS mock</td></tr>
+    <tr><td class="n">Aug 2026</td><td>Python + first proper script (Month 3 above)</td><td>CS50P lecture 6 · first CSV-handling script from scratch · AI Essentials cert · IELTS mock #2</td></tr>
+    <tr><td class="n">Sep 2026</td><td>Foundation Block deepening · API + functions</td><td>CS50P finished · Claude API quickstart followed · first API-calling script · IELTS mock #3 (writing/speaking focused)</td></tr>
+    <tr><td class="n">Oct 2026</td><td>Foundation Block exit + IELTS push</td><td><b>Exit test passed:</b> Python script reads CSV → calls Claude API → writes filtered CSV (no tutorial, no LLM helper) · daily IELTS writing corrections</td></tr>
+    <tr><td class="n">Nov 2026</td><td><b>IELTS exam</b></td><td>Sit <a href="https://ielts.org" target="_blank" rel="noopener">IELTS</a>/<a href="https://www.pearsonpte.com" target="_blank" rel="noopener">PTE</a> · target 7+ each band · book One Skill Retake only if one band missed</td></tr>
+    <tr><td class="n">Dec 2026</td><td><b>German starts</b> · P01 begins</td><td>IELTS score banked · <a href="https://learngerman.dw.com" target="_blank" rel="noopener">Nicos Weg A1</a> Unit 1-5 done · P01 (CSV-to-Sheet Automation, smallest) build started · Y1 finance review (₹1.5-2L?)</td></tr>
+    <tr><td class="n">Jan 2027</td><td>P01 ship + Data Analytics start</td><td>P01 live with README and numbers · <a href="https://www.coursera.org/professional-certificates/google-data-analytics" target="_blank" rel="noopener">Google Data Analytics</a> Course 1-2 · German A1 halfway</td></tr>
+    <tr><td class="n">Feb 2027</td><td>P02 build + LinkedIn rhythm</td><td>P02 (Public-API Tracker) started · LinkedIn 1 post/week habit locked · German A1 Unit 15+ done</td></tr>
+    <tr><td class="n">Mar 2027</td><td>P02 ship + first SQL</td><td>P02 live · Data Analytics Course 3-4 · first SQL practice on real datasets · 80+ connections</td></tr>
+    <tr><td class="n">Apr 2027</td><td>P03 build · A1 exam booked</td><td>P03 (Document Q&amp;A v1) started · <a href="https://www.goethe.de/ins/in/en/spr/prf.html" target="_blank" rel="noopener">Goethe A1</a> exam booked for May/Jun · Data Analytics Course 5-6</td></tr>
+    <tr><td class="n">May 2027</td><td>Year-1 close · A1 sat</td><td>3 public projects shipped (P01, P02, P03) · IELTS 7+ banked · A1 sat (target pass) · Data Analytics cert · ₹1.5-2L saved · LinkedIn at 100+ connections</td></tr>
+  </table></div>
+
+  <h3>Years 1-5, as commitments</h3>
+  <div class="years">
+    <div class="yr"><span class="y">Y1 · 2026-27</span><b>Foundation</b><p>Foundation Block cleared by M6 · IELTS 7+ each band · 3 documented projects (P01, P02, P03) · <a href="https://www.coursera.org/professional-certificates/google-data-analytics" target="_blank" rel="noopener">Google Data Analytics</a> + <a href="https://www.coursera.org/learn/google-ai-essentials" target="_blank" rel="noopener">AI Essentials</a> · German A1 certified · 100+ relevant connections · ₹1.5-2L saved.</p></div>
+    <div class="yr"><span class="y">Y2 · 2027-28</span><b>Identity</b><p>P04-P05 shipped · Python functional in 4+ projects · <a href="https://aws.amazon.com/certification/certified-cloud-practitioner/" target="_blank" rel="noopener">AWS CCP</a> passed · n8n cert · German <b>B1 certified by end Y2</b> · 200+ network, 40+ DE-based · headline becomes "AI Operations &amp; Automation" · ₹4-6L total.</p></div>
+    <div class="yr"><span class="y">Y3 · 2028-29</span><b>Deployment</b><p>P06-P08 shipped (8 core projects total) · German B2 in progress · <a href="https://anabin.kmk.org" target="_blank" rel="noopener">Anabin</a> + ZAB lodged · <b>Chancenkarte applied and granted</b> · 1-2 freelance/paid external references · 400+ network, 100+ DE-based · ₹9-12L total.</p></div>
+    <div class="yr"><span class="y">Y4 · 2029-30</span><b>Move + offer</b><p>Land in Germany on Chancenkarte (Y3 Q4 or Y4 Q1) · 6-9 months on-the-ground job hunt · <b>first job offer at €45-60K</b> · convert to work visa or Blue Card · B2 certified · ₹15-19L total deployed.</p></div>
+    <div class="yr"><span class="y">Y5 · 2030-31</span><b>Stabilise + PR clock</b><p>First full year in role · perform hard, document everything · second job hop at €55-70K possible · Blue Card PR clock running (21 months at B1+, 27 at A1) · 482 secondary pipeline closed unless an offer arrived organically · publish a Y1-Y5 playbook.</p></div>
+  </div>
+
+  <div class="callout warn"><b>The quarterly review ritual (non-negotiable):</b> every 13 weeks, open this page, the checklist tab, and your log. Answer three questions in writing: What shipped? What slipped, and why? What changes next quarter? A 5-year plan survives only if it is re-decided twenty times.</div>
+</section>
+
+<!-- ================= CHECKLIST ================= -->
+<section id="checklist">
+  <p class="eyebrow">Saved on this device · feeds the progress bar above</p>
+  <h2>Execution checklist</h2>
+  <p class="sub">Ticks persist in this browser via localStorage, so progress survives closing the tab. They do not sync across devices; use one primary device or mirror milestones in your daily log. Month labels assume a June 2026 start.</p>
+  <p>
+    <button class="btn ghost" id="ckReset">Reset all progress</button>
+    <button class="btn ghost" id="ckExport" style="margin-left:6px">Export progress (JSON)</button>
+    <button class="btn ghost" id="ckImport" style="margin-left:6px">Import progress</button>
+    <input type="file" id="ckImportFile" accept="application/json,.json" style="display:none">
+  </p>
+  <p class="sub" style="margin-top:6px;font-size:13px">localStorage is per-device. Export to JSON before switching browsers or clearing data; import on the new device to restore. Filename will include the date so old exports do not overwrite new ones.</p>
+
+  <div class="ckgroup">
+    <div class="ckhead"><h3 style="margin:0">Shared foundation · both runways</h3><span class="cnt"></span></div>
+    <label class="ck"><input type="checkbox" data-ck="sh-01"><span class="tx"><b>Public GitHub profile live with a professional README</b><span>Month 1</span></span></label>
+    <label class="ck"><input type="checkbox" data-ck="sh-01b"><span class="tx"><b>CS50P enrolled · VS Code installed · terminal working · first hello-world Python script pushed</b><span>Month 1</span></span></label>
+    <label class="ck"><input type="checkbox" data-ck="sh-01c"><span class="tx"><b>CS50P completed through lecture 6 (functions, files, loops, conditionals)</b><span>Month 3</span></span></label>
+    <label class="ck"><input type="checkbox" data-ck="sh-01d"><span class="tx"><b>Foundation Block exit test passed: Python script that reads CSV → calls Claude API → writes filtered CSV, written without tutorial or LLM-generated code</b><span>Month 6</span></span></label>
+    <label class="ck"><input type="checkbox" data-ck="sh-02"><span class="tx"><b>Project 01 (CSV-to-Sheet Automation, smallest) documented and public</b><span>Month 7-8</span></span></label>
+    <label class="ck"><input type="checkbox" data-ck="sh-02b"><span class="tx"><b>Project 02 (Public-API Tracker) documented and public</b><span>Month 9-10</span></span></label>
+    <label class="ck"><input type="checkbox" data-ck="sh-02c"><span class="tx"><b>Project 03 (Document Q&amp;A v1) documented and public</b><span>Month 11-12</span></span></label>
+    <label class="ck"><input type="checkbox" data-ck="sh-03"><span class="tx"><b>Migration savings account opened, ₹8-12K auto-transfer running</b><span>Month 1</span></span></label>
+    <label class="ck"><input type="checkbox" data-ck="sh-04"><span class="tx"><b>LinkedIn headline + banner updated; first post published</b><span>Month 1</span></span></label>
+    <label class="ck"><input type="checkbox" data-ck="sh-05"><span class="tx"><b>English exam chosen (IELTS vs PTE) after one free scored mock of each</b><span>Month 1-2</span></span></label>
+    <label class="ck"><input type="checkbox" data-ck="sh-06"><span class="tx"><b>English exam sat · 7+ each band banked</b><span>Month 5-6</span></span></label>
+    <label class="ck"><input type="checkbox" data-ck="sh-07"><span class="tx"><b>Google AI Essentials completed and on LinkedIn</b><span>Month 3</span></span></label>
+    <label class="ck"><input type="checkbox" data-ck="sh-08"><span class="tx"><b>Google Data Analytics completed (audit or financial aid)</b><span>Month 11</span></span></label>
+    <label class="ck"><input type="checkbox" data-ck="sh-09"><span class="tx"><b>100+ relevant connections, including 20+ DE-based and 10+ AU-based</b><span>Month 12</span></span></label>
+    <label class="ck"><input type="checkbox" data-ck="sh-10"><span class="tx"><b>First external/freelance automation delivered; testimonial captured</b><span>Month 18-24</span></span></label>
+    <label class="ck"><input type="checkbox" data-ck="sh-11"><span class="tx"><b>Experience letters + salary certificates archived as PDFs</b><span>Month 12-15</span></span></label>
+    <label class="ck"><input type="checkbox" data-ck="sh-12"><span class="tx"><b>Quarterly review ritual run at end of every 13 weeks (what shipped, what slipped, what changes)</b><span>Ongoing</span></span></label>
+  </div>
+
+  <div class="ckgroup">
+    <div class="ckhead"><h3 style="margin:0">🇩🇪 Germany track · primary runway</h3><span class="cnt"></span></div>
+    <label class="ck"><input type="checkbox" data-ck="de-01"><span class="tx"><b>Anabin checked: university H+ and degree entry confirmed</b><span>Month 12</span></span></label>
+    <label class="ck"><input type="checkbox" data-ck="de-02"><span class="tx"><b>Chancenkarte self-check on Make-it-in-Germany: 6+ points confirmed</b><span>Month 12</span></span></label>
+    <label class="ck"><input type="checkbox" data-ck="de-03"><span class="tx"><b>German A1 started (Nicos Weg + Anki)</b><span>Month 7</span></span></label>
+    <label class="ck"><input type="checkbox" data-ck="de-03b"><span class="tx"><b>Goethe/telc A1 passed</b><span>Month 12-13</span></span></label>
+    <label class="ck"><input type="checkbox" data-ck="de-04"><span class="tx"><b>ZAB Statement of Comparability ordered (≈ €208)</b><span>Month 18</span></span></label>
+    <label class="ck"><input type="checkbox" data-ck="de-05"><span class="tx"><b>A2 reached; B1 track running with weekly speaking practice (italki)</b><span>Month 18-22</span></span></label>
+    <label class="ck"><input type="checkbox" data-ck="de-06"><span class="tx"><b>Goethe/telc B1 passed</b><span>Month 22-24</span></span></label>
+    <label class="ck"><input type="checkbox" data-ck="de-06b"><span class="tx"><b>40 DE-based AI ops / automation professionals connected on LinkedIn, 5-8 informational conversations held</b><span>Month 12-24</span></span></label>
+    <label class="ck"><input type="checkbox" data-ck="de-06c"><span class="tx"><b>50-company DE target list built (English-first scale-ups, Berlin/Munich/Hamburg focus, recent ops/automation hires)</b><span>Month 24-30</span></span></label>
+    <label class="ck"><input type="checkbox" data-ck="de-07"><span class="tx"><b>Blocked-account provider chosen; funding plan written (€13,092)</b><span>Month 28</span></span></label>
+    <label class="ck"><input type="checkbox" data-ck="de-08"><span class="tx"><b>6 months of clean bank statements archived</b><span>Month 30</span></span></label>
+    <label class="ck"><input type="checkbox" data-ck="de-09"><span class="tx"><b>German-format CV (Lebenslauf) ready; cover-letter template written in DE + EN</b><span>Month 28</span></span></label>
+    <label class="ck"><input type="checkbox" data-ck="de-10"><span class="tx"><b>Remote applications live: StepStone, XING, LinkedIn DE, EnglishJobs.de, Berlin Startup Jobs</b><span>Month 28+</span></span></label>
+    <label class="ck"><input type="checkbox" data-ck="de-11"><span class="tx"><b>Consulate/VFS appointment booked early (6-8 week waits are normal)</b><span>Month 30-32</span></span></label>
+    <label class="ck"><input type="checkbox" data-ck="de-12"><span class="tx"><b>Blocked account funded · incoming health insurance bought (BAMF-compliant)</b><span>Before visa</span></span></label>
+    <label class="ck"><input type="checkbox" data-ck="de-13"><span class="tx"><b>Chancenkarte application lodged (€75) with motivation letter</b><span>Month 32-34</span></span></label>
+    <label class="ck"><input type="checkbox" data-ck="de-14"><span class="tx"><b>Arrived: Anmeldung within 2 weeks · German bank account · SIM · Steuer-ID requested</b><span>Week 1-2</span></span></label>
+    <label class="ck"><input type="checkbox" data-ck="de-14b"><span class="tx"><b>Local job search active: 5+ in-person meetups/month, 3-4 deep applications/week, all warm-pipelined</b><span>Month 1-9 in DE</span></span></label>
+    <label class="ck"><input type="checkbox" data-ck="de-15"><span class="tx"><b>Job secured → converted to Skilled Worker visa (§18a/b) or Blue Card</b><span>Within 12 months of arrival</span></span></label>
+    <label class="ck"><input type="checkbox" data-ck="de-16"><span class="tx"><b>German B2 passed on the ground</b><span>Year 5</span></span></label>
+    <label class="ck"><input type="checkbox" data-ck="de-17"><span class="tx"><b>PR path tracked: ~3 yrs Skilled Worker (or 27/21 months Blue Card with B1)</b><span>Year 5+</span></span></label>
+  </div>
+
+  <div class="ckgroup">
+    <div class="ckhead"><h3 style="margin:0">🇦🇺 Australia track · secondary, 482 only</h3><span class="cnt"></span></div>
+    <label class="ck"><input type="checkbox" data-ck="au-01"><span class="tx"><b>Honest acknowledgement recorded: 190/491 are structurally closed by age cliff; only 482 is live</b><span>Month 2</span></span></label>
+    <label class="ck"><input type="checkbox" data-ck="au-02"><span class="tx"><b>Occupation codes shortlisted for 482: 224712 / 224711 / 261111 (stretch)</b><span>Month 6</span></span></label>
+    <label class="ck"><input type="checkbox" data-ck="au-03"><span class="tx"><b>Following 482 sponsorship trends + 2 MARA-run channels</b><span>Month 6</span></span></label>
+    <label class="ck"><input type="checkbox" data-ck="au-03b"><span class="tx"><b>MARA scoping call done (₹5-8K, 30-45 min) · 482 feasibility confirmed for occupation code</b><span>Month 18-24</span></span></label>
+    <label class="ck"><input type="checkbox" data-ck="au-12a"><span class="tx"><b>30-40 AU-based AI ops connections accepted; thoughtful comments for 6+ weeks before connecting</b><span>Month 18-24</span></span></label>
+    <label class="ck"><input type="checkbox" data-ck="au-12c"><span class="tx"><b>40-company AU sponsor-research spreadsheet built; tiered by 482 history + fit</b><span>Month 24-30</span></span></label>
+    <label class="ck"><input type="checkbox" data-ck="au-12d"><span class="tx"><b>10-15 informational conversations opened with employees at AU target companies (value-first)</b><span>Month 30-36</span></span></label>
+    <label class="ck"><input type="checkbox" data-ck="au-12e"><span class="tx"><b>3-5 AU hiring managers remember your name without prompting · one unpaid value-piece delivered to each</b><span>Month 36-42</span></span></label>
+    <label class="ck"><input type="checkbox" data-ck="au-12"><span class="tx"><b>"Would you consider sponsorship?" conversation opened with 3-5 warmest AU contacts</b><span>Month 42-48</span></span></label>
+    <label class="ck"><input type="checkbox" data-ck="au-04"><span class="tx"><b>Paid MARA strategy session done if 482 offer materialises (₹15-20K)</b><span>Pre-offer</span></span></label>
+    <label class="ck"><input type="checkbox" data-ck="au-13"><span class="tx"><b>482 job offer received; nomination lodged by sponsor</b><span>Year 4-5</span></span></label>
+    <label class="ck"><input type="checkbox" data-ck="au-14"><span class="tx"><b>Visa lodged (482, AUD 3,210, often employer-paid)</b><span>Window</span></span></label>
+    <label class="ck"><input type="checkbox" data-ck="au-15"><span class="tx"><b>Medicals + police clearance completed</b><span>During application</span></span></label>
+    <label class="ck"><input type="checkbox" data-ck="au-16"><span class="tx"><b>Visa granted · relocation flight booked</b><span>Year 4-5</span></span></label>
+    <label class="ck"><input type="checkbox" data-ck="au-17"><span class="tx"><b>Landed: TFN in week 1, bank account, Medicare (if eligible), SIM</b><span>First weeks</span></span></label>
+    <label class="ck"><input type="checkbox" data-ck="au-18"><span class="tx"><b>186 nomination secured at 2 years on 482 (only PR path now available given age)</b><span>Year 6-7</span></span></label>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>Sources and verification.</b> Figures on this page were verified in June 2026 against official and specialist sources: make-it-in-germany.com and BMI thresholds (Chancenkarte €1,091/month blocked-account rate, Blue Card €50,700 / €43,759 shortage in 2026), anabin.kmk.org and ZAB for German degree recognition, immi.homeaffairs.gov.au (482 TSMIT AUD 79,499 from 1 Jul 2026). Thresholds index every year; re-verify before any payment or lodgement.</div>
+    <div><b>Not legal advice.</b> This is a planning document for a zero-technical-baseline career switcher at age 30. For occupation selection, evidence strategy, Chancenkarte points calculation, and visa lodgement, use one paid session with a German immigration adviser (primary route) or a MARA-registered agent (Australia secondary) at the decision points marked in the plan.</div>
+    <div class="mono">Built June 2026 · v3-zero-baseline (Germany-primary, AU-482-only, 6-month Foundation Block, B1-by-end-Y2 German timeline, 8 core + 4 stretch projects) · single-file · works offline once loaded · progress stored in your browser only · push to GitHub → Settings → Pages to host</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  var LS_TAB="roadmap-tab-v1", LS_CK="roadmap-checks-v1";
+
+  /* ---------- tabs ---------- */
+  var tabs=[].slice.call(document.querySelectorAll(".tab"));
+  var secs=[].slice.call(document.querySelectorAll("main > section"));
+  function show(id,push){
+    var ok=secs.some(function(s){return s.id===id});
+    if(!ok) id="overview";
+    secs.forEach(function(s){s.classList.toggle("on",s.id===id)});
+    tabs.forEach(function(t){t.classList.toggle("on",t.dataset.t===id)});
+    try{localStorage.setItem(LS_TAB,id)}catch(e){}
+    if(push){ try{ if(history.replaceState) history.replaceState(null,"","#"+id); }catch(e){} }
+    var active=document.querySelector(".tab.on");
+    if(active&&active.scrollIntoView) active.scrollIntoView({block:"nearest",inline:"center"});
+  }
+  tabs.forEach(function(t){t.addEventListener("click",function(){show(t.dataset.t,true);window.scrollTo({top:0})})});
+  try{window.addEventListener("hashchange",function(){show(location.hash.replace("#",""),false)});}catch(e){}
+  var start=null;try{start=location.hash?location.hash.replace("#",""):null;}catch(e){}
+  if(!start){try{start=localStorage.getItem(LS_TAB)}catch(e){}}
+  show(start||"overview",false);
+
+  /* ---------- checklist persistence ---------- */
+  var boxes=[].slice.call(document.querySelectorAll("input[data-ck]"));
+  var state={};
+  try{state=JSON.parse(localStorage.getItem(LS_CK)||"{}")||{}}catch(e){state={}}
+  function save(){try{localStorage.setItem(LS_CK,JSON.stringify(state))}catch(e){}}
+  function paint(){
+    boxes.forEach(function(b){
+      var on=!!state[b.dataset.ck];
+      b.checked=on;
+      b.closest(".ck").classList.toggle("done",on);
+    });
+    document.querySelectorAll(".ckgroup").forEach(function(g){
+      var bs=[].slice.call(g.querySelectorAll("input[data-ck]"));
+      var done=bs.filter(function(b){return b.checked}).length;
+      var c=g.querySelector(".cnt");
+      if(c) c.textContent=done+" / "+bs.length+" done";
+    });
+    var total=boxes.length, done=boxes.filter(function(b){return b.checked}).length;
+    var pct=total?Math.round(done*100/total):0;
+    var fill=document.getElementById("navbar-fill");
+    var lab=document.getElementById("navbar-pct");
+    if(fill) fill.style.width=pct+"%";
+    if(lab) lab.textContent=pct+"% executed";
+  }
+  boxes.forEach(function(b){
+    b.addEventListener("change",function(){
+      state[b.dataset.ck]=b.checked;
+      if(!b.checked) delete state[b.dataset.ck];
+      save(); paint();
+    });
+  });
+  var reset=document.getElementById("ckReset");
+  if(reset) reset.addEventListener("click",function(){
+    if(confirm("Reset all checklist progress on this device?")){state={};save();paint();}
+  });
+
+  /* ---------- export progress as JSON ---------- */
+  var exportBtn=document.getElementById("ckExport");
+  if(exportBtn) exportBtn.addEventListener("click",function(){
+    try{
+      var payload={
+        version:"v3",
+        exported_at:new Date().toISOString(),
+        active_tab:localStorage.getItem(LS_TAB)||"overview",
+        checks:state
+      };
+      var blob=new Blob([JSON.stringify(payload,null,2)],{type:"application/json"});
+      var url=URL.createObjectURL(blob);
+      var a=document.createElement("a");
+      var d=new Date();
+      var stamp=d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+      a.href=url; a.download="flightplan-progress-"+stamp+".json";
+      document.body.appendChild(a); a.click(); document.body.removeChild(a);
+      setTimeout(function(){URL.revokeObjectURL(url)},1000);
+    }catch(e){alert("Export failed: "+e.message)}
+  });
+
+  /* ---------- import progress from JSON ---------- */
+  var importBtn=document.getElementById("ckImport");
+  var importFile=document.getElementById("ckImportFile");
+  if(importBtn&&importFile){
+    importBtn.addEventListener("click",function(){importFile.click()});
+    importFile.addEventListener("change",function(ev){
+      var file=ev.target.files&&ev.target.files[0];
+      if(!file) return;
+      var reader=new FileReader();
+      reader.onload=function(e){
+        try{
+          var data=JSON.parse(e.target.result);
+          var incoming=data&&data.checks;
+          if(!incoming||typeof incoming!=="object"){
+            alert("That file does not look like a flight-plan progress export.");
+            return;
+          }
+          var keys=Object.keys(incoming).length;
+          if(!confirm("Import "+keys+" checked items? This will overwrite progress on this device.")){
+            importFile.value=""; return;
+          }
+          state={};
+          Object.keys(incoming).forEach(function(k){ if(incoming[k]===true) state[k]=true; });
+          save(); paint();
+          alert("Imported "+keys+" items successfully.");
+        }catch(err){
+          alert("Could not read that file: "+err.message);
+        }
+        importFile.value="";
+      };
+      reader.readAsText(file);
+    });
+  }
+  paint();
+
+  /* ---------- departure board status ---------- */
+  var el=document.getElementById("boardStatus");
+  if(el){
+    var startDate=new Date(2026,5,1); /* Jun 2026 */
+    var now=new Date();
+    var months=(now.getFullYear()-startDate.getFullYear())*12+(now.getMonth()-startDate.getMonth());
+    var yr=Math.floor(Math.max(0,months)/12)+1;
+    if(yr<1) yr=1;
+    el.textContent = yr>5 ? "ARRIVED · PLAN COMPLETE" : "BOARDING · YEAR "+yr;
+  }
+})();
+</script>
+</body>
+</html>
